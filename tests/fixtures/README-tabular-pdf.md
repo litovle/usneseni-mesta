@@ -15,3 +15,9 @@ in a nine-page table with only identifier and decision-text columns. Several
 decisions continue on the next page. The meeting date (12 November 2026) comes
 from the notice title preserved in the filename by the synchronizer; the footer
 and PDF metadata instead contain the generation date (20 November 2026).
+
+The unmodified public fixture `tabular_rm_2_2026.pdf` comes from
+https://www.litovel.eu/filemanager/files/file.php?file=5264043.
+It contains 53 resolutions from the 3 December 2026 meeting, numbered
+`UR-33-2/26` through `UR-85-2/26`. The ID column wraps after the final hyphen,
+and lines from the other columns interrupt IDs in plain-text extraction.
