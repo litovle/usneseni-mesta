@@ -1,0 +1,23 @@
+{
+  "id": "UR-77-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "text_raw": "Rada města Litovel schvaluje zřízení a složení Komise\npro dopravu s účinností od 11. 1. 2027: předseda: Mgr.\nJiří Konečný, členové: Ing. Radovan Vašíček, Ing. Pavel\nFilípek, Ing. Martin Benešl, Ing. David Pöschl,\nzapisovatel: Martin Kopečný.",
+  "source_format": "tabular",
+  "agenda_title": "Zřízení komisí rady města",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  }
+}

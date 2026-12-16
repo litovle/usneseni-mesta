@@ -1,0 +1,46 @@
+{
+  "id": "UR-64-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "odpisový plán majetku\nZákladní školy Litovel, Vítězná 1250, okres Olomouc\npodle předloženého návrhu.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "ZŠ Vítězná - schválení odpisového plánu",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "education",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "972249193fe188c324bf8ad1e11535e99dd47909380fcaa1c64f1bdea1f36100",
+    "prediction": {
+      "category": "education",
+      "confidence": 0.99,
+      "second_category": "waste",
+      "second_confidence": 0.0,
+      "margin": 0.99,
+      "entropy": 0.04
+    }
+  }
+}

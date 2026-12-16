@@ -1,0 +1,46 @@
+{
+  "id": "UR-50-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "uzavření Dodatku č. 2 ke\nSmlouvě o dílo na komplexní zajištění zadávacího řízení\nna dodavatele investičního záměru \"Instalace FVE na\nČOV Litovel\", výkonu TDS a dotačního managementu k\nakci \"Instalace fotovoltaické elektrárny na ČOV ve městě\nLitovel“ mezi SEVEn Energy s.r.o., IČO 27876829 a\nměstem Litovel, v předloženém znění.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Dodatek č. 2 - komplexní zajištění služeb FVE na ČOV",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "infrastructure",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "7d64e3da0dbdacb5266f4db6a3830e51066eb94ffc976e7552119bd4d2729f08",
+    "prediction": {
+      "category": "infrastructure",
+      "confidence": 1.0,
+      "second_category": "transport",
+      "second_confidence": 0.0,
+      "margin": 0.99,
+      "entropy": 0.04
+    }
+  }
+}

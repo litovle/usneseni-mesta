@@ -1,0 +1,23 @@
+{
+  "id": "UR-79-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "text_raw": "Rada města Litovel schvaluje zřízení a složení Komise\nSPOZ s účinností od 11. 1. 2027: předseda: Bc. Zdeněk\nJančí, členové: Mgr. Simona Čapáková, Jaromír Jindra,\nJana Konečná, Zdeňka Čamková, Jitka Bartoňová, Marie\nMikešová, zapisovatelka: Petra Robenková.",
+  "source_format": "tabular",
+  "agenda_title": "Zřízení komisí rady města",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  }
+}

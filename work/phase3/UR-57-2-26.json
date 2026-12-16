@@ -1,0 +1,46 @@
+{
+  "id": "UR-57-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "Dodatek č. 19 ke Smlouvě\no dílo o provádění úklidových prací, uzavřené s panem Z.\nH., IČO 15397017, kterým se s účinností od 1. 1. 2027\nupravuje cena za poskytované úklidové služby v objektu\nPolikliniky Litovel, Kollárova 664/1, v předloženém\nznění.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Dodatek č. 19 ke Smlouvě o dílo o provádění úklidových prací (Poliklinika Litovel)",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "social",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "34c567b4d36460e6fc0ed296a759680c3329e53254c61a951f3f81e7e5e8651a",
+    "prediction": {
+      "category": "social",
+      "confidence": 0.97,
+      "second_category": "administration",
+      "second_confidence": 0.03,
+      "margin": 0.94,
+      "entropy": 0.15
+    }
+  }
+}

@@ -38401,6 +38401,165 @@
     "plain_title": "obec Cholina - dar na provoz Pošty Partner v Cholině",
     "affected_place": "obec Cholina"
   },
+  "190/2026/RM": {
+    "opatreni_id": "RO/20/2026",
+    "rows": [
+      {
+        "section_type": "prijmy",
+        "row_number": 1,
+        "amount": "350 708,00",
+        "amount_value": 350708.0,
+        "description": "finanční příspěvek pro TS Litovel na obnovu, zajištění a výchovu lesních porostů do 40 let věku (RZ 190/2026/RM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 2,
+        "amount": "47 230,00",
+        "amount_value": 47230.0,
+        "description": "finanční příspěvek pro TS Litovel na ekologické a k přírodě šetrné technologie při hospodaření v lesích (RZ 190/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 1,
+        "amount": "350 708,00",
+        "amount_value": 350708.0,
+        "description": "Finanční příspěvek pro TS Litovel na obnovu, zajištění a výchovu lesních porostů do 40 let věku - převod příjemci (RZ 190/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 2,
+        "amount": "47 230,00",
+        "amount_value": 47230.0,
+        "description": "finanční příspěvek pro TS Litovel na ekologické a k přírodě šetrné technologie při hospodaření v lesích - převod příjemci (RZ 190/2026/RM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-59-2/26"
+    ],
+    "plain_title": "",
+    "affected_place": ""
+  },
+  "191/2026/RM": {
+    "opatreni_id": "RO/20/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 3,
+        "amount": "-295 860,00",
+        "amount_value": -295860.0,
+        "description": "platy zam-ců v pracovním poměru (RZ 191/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 4,
+        "amount": "295 860,00",
+        "amount_value": 295860.0,
+        "description": "povinné pojistné na sociální zabezpečení a příspěvek na státní pol. zam. (RZ 191/2026/RM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-59-2/26"
+    ],
+    "plain_title": "povinné pojistné na sociální zabezpečení a příspěvek na státní pol. zam",
+    "affected_place": "povinné pojistné na sociální zabezpečení a příspěvek na státní pol. zam"
+  },
+  "192/2026/RM": {
+    "opatreni_id": "RO/20/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 5,
+        "amount": "-10 000,00",
+        "amount_value": -10000.0,
+        "description": "Muzeum - odměny za užití duševního vlastnictví (192/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 6,
+        "amount": "-5 000,00",
+        "amount_value": -5000.0,
+        "description": "Muzeum - knihy, učební pomůcky, tisk (RZ 192/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 7,
+        "amount": "-140 000,00",
+        "amount_value": -140000.0,
+        "description": "Muzeum - DDHM (RZ 192/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 8,
+        "amount": "-10 000,00",
+        "amount_value": -10000.0,
+        "description": "Muzeum - studená voda (RZ 192/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 9,
+        "amount": "-15 000,00",
+        "amount_value": -15000.0,
+        "description": "Muzeum - plyn depozitář (RZ 192/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 10,
+        "amount": "-5 000,00",
+        "amount_value": -5000.0,
+        "description": "Muzeum - konzultační, poradenské a právní služby (RZ 192/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 11,
+        "amount": "-5 000,00",
+        "amount_value": -5000.0,
+        "description": "Muzeum - služby školení a vzdělávání (RZ 192/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 12,
+        "amount": "-117 007,25",
+        "amount_value": -117007.25,
+        "description": "Muzeum - opravy a udržování (RZ 192/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 15,
+        "amount": "307 007,25",
+        "amount_value": 307007.25,
+        "description": "Muzeum - oprava střechy a krovu - PD (RZ 192/2026/RM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-83-2/26"
+    ],
+    "plain_title": "Muzeum - oprava střechy a krovu - PD",
+    "affected_place": "Muzeum / oprava střechy a krovu"
+  },
+  "193/2026/RM": {
+    "opatreni_id": "RO/20/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 13,
+        "amount": "-70 000,00",
+        "amount_value": -70000.0,
+        "description": "OŠKS - rezerva (RZ 193/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 14,
+        "amount": "70 000,00",
+        "amount_value": 70000.0,
+        "description": "Školní jídelna - oprava jističů (RZ 193/2026/RM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-84-2/26"
+    ],
+    "plain_title": "Školní jídelna - oprava jističů",
+    "affected_place": "Školní jídelna / oprava jističů"
+  },
   "1/2026/ZM": {
     "opatreni_id": "RO/1/2026",
     "rows": [

@@ -1,0 +1,52 @@
+{
+  "id": "UR-44-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "revokuje"
+  ],
+  "subject": "usnesení č.\nRM/2575/82/2026 ze dne 22. 10. 2026 a schvaluje\nuzavření Smlouvy o náhradě za omezení užívání\nnemovitosti a smlouva o budoucí smlouvě o zřízení\nslužebnosti uzavírané mezi městem Litovel a\nOlomouckým krajem zastoupeným Správou silnic\nOlomouckého kraje, k investiční akci \"Myslechovice –\nrozšíření stávajícího veřejného osvětlení\" v předloženém\nznění.",
+  "items": [],
+  "tail": null,
+  "references_out": [
+    {
+      "raw": "RM/2575/82/2026",
+      "type": "explicit",
+      "resolved": "RM/2575/82/2026"
+    }
+  ],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Smlouva o náhradě za omezení užívání nemovitosti a smlouva o budoucí smlouvě o zřízení služebnosti (SSOK)",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "property",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "b0721694e1dd7ed5010e44a65879f611a0518147d86247a4b247606238035132",
+    "prediction": {
+      "category": "property",
+      "confidence": 1.0,
+      "second_category": "transport",
+      "second_confidence": 0.0,
+      "margin": 1.0,
+      "entropy": 0.01
+    }
+  }
+}

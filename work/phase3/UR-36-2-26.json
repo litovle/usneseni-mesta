@@ -1,0 +1,48 @@
+{
+  "id": "UR-36-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "doporučuje"
+  ],
+  "subject": "Zastupitelstvu města\nLitovel schválit uzavření Směnné a kupní smlouvy se\nZemědělským družstvem Unčovice, jejímž předmětem je\nsměna pozemku parc.č. 129/7 o výměře 15 052 m2 v\nmajetku města za nově vzniklý pozemek parc.č. 133/8 o\nvýměře 15 052 m2 v majetku ZD Unčovice, vše k.ú.\nUnčovice, a koupě pozemku parc.č. 666 o výměře 17 m2\nk.ú. Unčovice (v majetku ZD Unčovice) za částku 500\nKč/m2, v předloženém znění. Vedlejší náklady hradí\nměsto Litovel.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [
+    "500\nKč"
+  ],
+  "source_format": "tabular",
+  "agenda_title": "Směnná a kupní smlouva",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "property",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "933852a567ce7219cff06ec34a42d7d91c06c2d39d97ce1c60b554d446d294c5",
+    "prediction": {
+      "category": "property",
+      "confidence": 1.0,
+      "second_category": "transport",
+      "second_confidence": 0.0,
+      "margin": 1.0,
+      "entropy": 0.01
+    }
+  }
+}

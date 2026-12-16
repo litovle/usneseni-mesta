@@ -1,0 +1,46 @@
+{
+  "id": "UR-49-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "uzavření Dodatku č.1 ke\nSmlouvě o dílo ze dne 10. 2. 2026 na administraci\nopakované žádosti o dotaci na projekt \"Rekonstrukce\nSvatojánského mostu v Litovli\" se společností Osigeno\ns.r.o. – veřejné zakázky a dotace s.r.o., v předloženém\nznění.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Dodatek č. 1 ke Smlouvě o dílo na administraci opakované žádosti o dotaci na projekt \"Rekonstrukce Svatojánského mostu v Litovli\"",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "transport",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "1647ae0e5b001fd779d2b7fb62dc99f727c79d8f25f3e632752a1430f0c352fb",
+    "prediction": {
+      "category": "transport",
+      "confidence": 0.99,
+      "second_category": "sport",
+      "second_confidence": 0.0,
+      "margin": 0.99,
+      "entropy": 0.05
+    }
+  }
+}

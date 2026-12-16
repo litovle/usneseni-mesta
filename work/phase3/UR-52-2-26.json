@@ -1,0 +1,46 @@
+{
+  "id": "UR-52-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "uzavření Smlouvy o dílo\nmezi městem Litovel jako objednatelem a společností\nOsigeno s.r.o.– veřejné zakázky a dotace s.r.o., pro\npodání žádosti o dotaci na stavební akci \"Muzeum\nLitovel – I. etapa – stavební úpravy“ v předloženém\nznění.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Smlouva o dílo - zpracování žádosti o dotaci pro projekt \"Muzeum Litovel – I. etapa – stavební úpravy“",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "culture",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "ae39a6ff0f2240355c6db6e4cffac220fb88ddc0c06b8a4a3ea56edf2c32aeb2",
+    "prediction": {
+      "category": "culture",
+      "confidence": 1.0,
+      "second_category": "sport",
+      "second_confidence": 0.0,
+      "margin": 0.99,
+      "entropy": 0.03
+    }
+  }
+}
