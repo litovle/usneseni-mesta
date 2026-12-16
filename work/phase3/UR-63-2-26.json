@@ -1,0 +1,46 @@
+{
+  "id": "UR-63-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "změny účelově vázaných\npříspěvků na rok 2026 pro Základní školu Litovel,\nJungmannova 655, okres Olomouc, pro Základní školu\nLitovel, Vítězná 1250, okres Olomouc\na pro Základní školu a mateřskou školu Nasobůrky.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Změny ÚVP pro školské PO",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "education",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "3ceaae4709e7f7b3033fb78a9f5cbca2a89aaf3fc8ec30de14c1dd65acf1e478",
+    "prediction": {
+      "category": "education",
+      "confidence": 1.0,
+      "second_category": "culture",
+      "second_confidence": 0.0,
+      "margin": 0.99,
+      "entropy": 0.04
+    }
+  }
+}

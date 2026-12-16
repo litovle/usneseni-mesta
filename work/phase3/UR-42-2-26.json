@@ -1,0 +1,46 @@
+{
+  "id": "UR-42-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "uzavření Kupní smlouvy,\njejímž předmětem je sedlářský šicí stroj, mezi městem\nLitovel a paní J. K. v předloženém znění.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Kupní smlouva - Muzeum Litovel (sedlářský šicí stroj)",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "culture",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "0b8c3f3bc2fc25fe2abc168fb9e32a2a2affaecb3503379c7bbac248873aa400",
+    "prediction": {
+      "category": "culture",
+      "confidence": 0.7,
+      "second_category": "education",
+      "second_confidence": 0.26,
+      "margin": 0.44,
+      "entropy": 0.75
+    }
+  }
+}

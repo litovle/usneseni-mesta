@@ -1,0 +1,46 @@
+{
+  "id": "UR-71-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "doporučuje"
+  ],
+  "subject": "Zastupitelstvu města\nLitovel přijmout usnesení ve znění: Zastupitelstvo města\nLitovel v souladu s § 132 odst. 1 zákona č. 283/2021 Sb.\nStavební zákon, ve znění účinném od 1. 1. 2027, přenáší\nna Radu města Litovel pravomoc schvalovat plánovací\nsmlouvy uzavírané městem Litovel podle stavebního\nzákona, s výjimkou plánovacích smluv obsahujících\nujednání, jejichž schválení je podle zákona vyhrazeno\nzastupitelstvu města. Toto pověření se vztahuje na\nschvalování plánovacích smluv v plném rozsahu\nstanoveném stavebním zákonem a nabývá účinnosti\ndnem 1.1.2027 (resp. nabytím účinnosti zákona č.\n215/2026 Sb. Zákon, kterým se mění zákon č. 283/2021\nSb., stavební zákon, ve znění pozdějších předpisů, a další\nsouvisející zákony).",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Plánovací smlouvy",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "administration",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "89c64d6caa0e0c0c7cbe5e99104caf0641f215b9a4479592dc8079fb49bec153",
+    "prediction": {
+      "category": "administration",
+      "confidence": 1.0,
+      "second_category": "social",
+      "second_confidence": 0.0,
+      "margin": 1.0,
+      "entropy": 0.02
+    }
+  }
+}

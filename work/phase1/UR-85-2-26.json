@@ -1,0 +1,23 @@
+{
+  "id": "UR-85-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "text_raw": "Rada města Litovel souhlasí s navrženou výší odměny\npro ředitelku Městského klubu Litovel dle důvodové\nzprávy.",
+  "source_format": "tabular",
+  "agenda_title": "Odměna řediteli příspěvkové organizace",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  }
+}

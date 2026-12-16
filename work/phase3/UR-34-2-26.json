@@ -1,0 +1,46 @@
+{
+  "id": "UR-34-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "pověřuje"
+  ],
+  "subject": "odbor MHaSI stanovením\nprodejní ceny pozemku parc.č. 57/47, k.ú. Chudobín,\nprostřednictvím realitní kanceláře.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Žádost o adresný prodej pozemku parc.č. 57/47, k.ú. Chudobín - opakované předložení",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "property",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "3467428f2f0de75fcfdd9b694dec32091531fcf228b12a1f9f11a1a5bf1c90ea",
+    "prediction": {
+      "category": "property",
+      "confidence": 1.0,
+      "second_category": "education",
+      "second_confidence": 0.0,
+      "margin": 1.0,
+      "entropy": 0.01
+    }
+  }
+}

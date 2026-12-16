@@ -1,0 +1,46 @@
+{
+  "id": "UR-56-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "uzavření Dodatku č. 4 ke\nSmlouvě o dílo k akci „Část 1 – Odkanalizování a\nlikvidace OV v místní části Savín a zásobování místní\nčásti Savín pitnou vodou“ mezi městem Litovel a\nKanalizace a vodovod Litovel, správce společnosti\nSTRABAG, a.s., druhý společník QUANTUM a.s., v\npředloženém znění",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Dodatek č. 4 - \"Část 1 – Odkanalizování a likvidace OV v místní části Savín a zásobování místní části Savín pitnou vodou\"",
+  "voting": {
+    "for": {
+      "count": 6,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 6 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "infrastructure",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "0a7823db00a959742c26439672170f3589b5beb36540744928d8ad0c045801d9",
+    "prediction": {
+      "category": "infrastructure",
+      "confidence": 1.0,
+      "second_category": "transport",
+      "second_confidence": 0.0,
+      "margin": 0.99,
+      "entropy": 0.04
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "UR-43-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "revokuje"
+  ],
+  "subject": "usnesení č. 2546/81 ze dne\n1. 10.2 026 a současně schvaluje Smlouvu o budoucí\nsmlouvě o zřízení věcného břemene a souhlasu se\nzřízením stavby v upraveném předloženém znění.",
+  "items": [],
+  "tail": null,
+  "references_out": [
+    {
+      "raw": "2546/81",
+      "type": "implicit",
+      "resolved": null
+    }
+  ],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Smlouva o smlouvě budoucí o zřízení VB Rozvadovice - revokace a úprava",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "property",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "6469568b1624ac0cfdef1d682942ca6e9cbc371c4be6ac46d2dfb5b2e2c6d6ff",
+    "prediction": {
+      "category": "property",
+      "confidence": 1.0,
+      "second_category": "transport",
+      "second_confidence": 0.0,
+      "margin": 1.0,
+      "entropy": 0.01
+    }
+  }
+}

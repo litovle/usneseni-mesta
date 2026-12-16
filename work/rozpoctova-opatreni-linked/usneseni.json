@@ -72594,7 +72594,12 @@
     },
     "term_id": "2022-2026",
     "term_label": "Volební období 2022-2026",
-    "references_in": [],
+    "references_in": [
+      {
+        "from": "UR-43-2/26",
+        "action": "revokuje"
+      }
+    ],
     "budget_change_links": [],
     "budget_opatreni_approved": []
   },
@@ -73914,7 +73919,12 @@
     },
     "term_id": "2026-2030",
     "term_label": "Volební období 2026-2030",
-    "references_in": [],
+    "references_in": [
+      {
+        "from": "UR-44-2/26",
+        "action": "revokuje"
+      }
+    ],
     "budget_change_links": [],
     "budget_opatreni_approved": []
   },
@@ -110425,6 +110435,367 @@
     "budget_opatreni_approved": []
   },
   {
+    "id": "UR-33-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "návrh programu jednání s\ntěmito změnami:\n- doplňuje se bod č. 52 - Schválení zveřejnění výzvy k\npodání nabídky k veřejné zakázce malého rozsahu\n\"Senior taxi Litovel\"\n- doplňuje se bod č. 53 - Dodatek č. 1 ke Smlouvě o dílo\nSML/029/2026/MH\n- doplňuje se bod č. 54 - Rozpočtové změny v\nkompetenci RM II\n- doplňuje se bod č. 55 - Odměňování členů ZML a\nfyzických osob od 1. ledna 2027",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Schválení programu jednání",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "social",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "df6fe8a20c26e0b98c88cc727501605ef3122cc38242b58a7f61b0d8d3da0ea8",
+      "prediction": {
+        "category": "social",
+        "confidence": 0.99,
+        "second_category": "administration",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.05
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-34-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "pověřuje"
+    ],
+    "subject": "odbor MHaSI stanovením\nprodejní ceny pozemku parc.č. 57/47, k.ú. Chudobín,\nprostřednictvím realitní kanceláře.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Žádost o adresný prodej pozemku parc.č. 57/47, k.ú. Chudobín - opakované předložení",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "3467428f2f0de75fcfdd9b694dec32091531fcf228b12a1f9f11a1a5bf1c90ea",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "education",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-35-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "doporučuje"
+    ],
+    "subject": "Zastupitelstvu města\nLitovel schválit předloženou Kupní smlouvu mezi\nměstem Litovel, jako prodávajícím a CEREALIS, a.s.,\njako kupujícím, jejímž předmětem je prodej nově\nvzniklého pozemku parc.č. 33/2, 68 m2, k.ú. Tři Dvory u\nLitovle, za cenu 500 Kč/m2. Vedlejší náklady hradí\nkupující.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [
+      "500 Kč"
+    ],
+    "source_format": "tabular",
+    "agenda_title": "Kupní smlouva - nově vzniklý pozemek parc.č. 33/2, k.ú. Tři Dvory u Litovle",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "44977e9ad7d2298e2343086202fa661da4aa61826b2e433db93bc0cb4b56aa4d",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-36-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "doporučuje"
+    ],
+    "subject": "Zastupitelstvu města\nLitovel schválit uzavření Směnné a kupní smlouvy se\nZemědělským družstvem Unčovice, jejímž předmětem je\nsměna pozemku parc.č. 129/7 o výměře 15 052 m2 v\nmajetku města za nově vzniklý pozemek parc.č. 133/8 o\nvýměře 15 052 m2 v majetku ZD Unčovice, vše k.ú.\nUnčovice, a koupě pozemku parc.č. 666 o výměře 17 m2\nk.ú. Unčovice (v majetku ZD Unčovice) za částku 500\nKč/m2, v předloženém znění. Vedlejší náklady hradí\nměsto Litovel.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [
+      "500\nKč"
+    ],
+    "source_format": "tabular",
+    "agenda_title": "Směnná a kupní smlouva",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "933852a567ce7219cff06ec34a42d7d91c06c2d39d97ce1c60b554d446d294c5",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-37-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "doporučuje"
+    ],
+    "subject": "Zastupitelstvu města\nLitovel schválit zveřejnění záměru prodeje budovy č.p.\n31 stojící na pozemku parc.č. st. 25 k.ú. Chudobín, vč.\npozemku, v předloženém znění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Záměr prodeje budovy č.p. 31 k.ú. Chudobín",
+    "voting": {
+      "for": {
+        "count": 6,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 6 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "b2d8a89ead74cbb594e5592d67bf98f046267f6c2c93a4bdf8f9898dec19db5b",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-38-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "zveřejnění záměru\npronájmu nebytových prostor sloužících k podnikání o\ncelkové výměře 59,30 m², umístěných ve III. nadzemním\npodlaží budovy č. p. 664/1 v Litovli, ul. Kollárova\n(Poliklinika), za účelem poskytování zdravotních služeb.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Zveřejnění záměru pronájmu nebytových prostor - Poliklinika",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "88930d75684675883d09161bd226e75b9d1cf8f8450cd6c8ff46cb03f7a47855",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-39-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "bere na vědomí"
+    ],
+    "subject": "výpověď Smlouvy o\nnájmu a podnájmu nebytových prostor ze dne 29. 12.\n2005, ve znění pozdějších dodatků, uzavřené s\nVšeobecnou zdravotní pojišťovnou České republiky, IČO\n41197518, se sídlem Orlická 2020/4, 130 00 Praha 3,\ntýkající se nebytových prostor o celkové výměře 77,05 m²\nnacházejících se v budově č. p. 791/4 na ulici 1. máje v\nLitovli (vchod z ul. Poděbradova), přičemž nájemní vztah\nbude ukončen ke dni 28. 2. 2027.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Výpověď Smlouvy o nájmu a podnájmu nebytových prostor v objektu 1. máje 791/4 - provozovna VZP",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "7af647e3a44d03e40abe65623a2bb4f6386eeaecf4094d51aaeedb717157beba",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "education",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
     "id": "UR-4-1/26",
     "datum": "2026-11-12",
     "organ": "Rada města Litovel",
@@ -110454,6 +110825,528 @@
         "second_confidence": 0.0,
         "margin": 1.0,
         "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-40-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "uzavření smluv o nájmu\nbytu mezi městem Litovel a jednotlivými nájemci,\nuvedenými v příloze, v předloženém znění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Smlouvy o nájmu bytu",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "5e6988e1bc7146ed87a11995e079cf75b0872fc957da951aca0e8208a3c7f802",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "education",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-41-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "bere na vědomí"
+    ],
+    "subject": "důvodovou zprávu\nvčetně příloh a schvaluje změnu smlouvy s Komerční\nbankou, a.s. o používání KB e Tradingu dle předloženého\nnávrhu.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Změna smlouvy o používání KB eTradingu",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "finance",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "7a65db21cac15581e7c0ba50f768bbb94c4f5b5d56035d82c17881a6d5260c7a",
+      "prediction": {
+        "category": "finance",
+        "confidence": 1.0,
+        "second_category": "education",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.03
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-42-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "uzavření Kupní smlouvy,\njejímž předmětem je sedlářský šicí stroj, mezi městem\nLitovel a paní J. K. v předloženém znění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Kupní smlouva - Muzeum Litovel (sedlářský šicí stroj)",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "culture",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "0b8c3f3bc2fc25fe2abc168fb9e32a2a2affaecb3503379c7bbac248873aa400",
+      "prediction": {
+        "category": "culture",
+        "confidence": 0.7,
+        "second_category": "education",
+        "second_confidence": 0.26,
+        "margin": 0.44,
+        "entropy": 0.75
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-43-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "revokuje"
+    ],
+    "subject": "usnesení č. 2546/81 ze dne\n1. 10.2 026 a současně schvaluje Smlouvu o budoucí\nsmlouvě o zřízení věcného břemene a souhlasu se\nzřízením stavby v upraveném předloženém znění.",
+    "items": [],
+    "tail": null,
+    "references_out": [
+      {
+        "raw": "2546/81",
+        "type": "implicit",
+        "resolved": "RM/2546/81/2026"
+      }
+    ],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Smlouva o smlouvě budoucí o zřízení VB Rozvadovice - revokace a úprava",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "6469568b1624ac0cfdef1d682942ca6e9cbc371c4be6ac46d2dfb5b2e2c6d6ff",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-44-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "revokuje"
+    ],
+    "subject": "usnesení č.\nRM/2575/82/2026 ze dne 22. 10. 2026 a schvaluje\nuzavření Smlouvy o náhradě za omezení užívání\nnemovitosti a smlouva o budoucí smlouvě o zřízení\nslužebnosti uzavírané mezi městem Litovel a\nOlomouckým krajem zastoupeným Správou silnic\nOlomouckého kraje, k investiční akci \"Myslechovice –\nrozšíření stávajícího veřejného osvětlení\" v předloženém\nznění.",
+    "items": [],
+    "tail": null,
+    "references_out": [
+      {
+        "raw": "RM/2575/82/2026",
+        "type": "explicit",
+        "resolved": "RM/2575/82/2026"
+      }
+    ],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Smlouva o náhradě za omezení užívání nemovitosti a smlouva o budoucí smlouvě o zřízení služebnosti (SSOK)",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "b0721694e1dd7ed5010e44a65879f611a0518147d86247a4b247606238035132",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-45-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": " po uplynutí lhůt dle § 246\nZZVZ, uzavření Smlouvy o dílo mezi městem Litovel a\nOBŠIL elektro s.r.o. IČO 219 40 908 týkající se realizace\nakce \"Instalace fotovoltaické elektrárny na ČOV ve městě\nLitovel\", v předloženém znění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Smlouva o dílo - Instalace fotovoltaické elektrárny na ČOV ve městě Litovel",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "infrastructure",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "2820e90643892957b3e9d6ab21f79377f4c4dc5e638914230ec0b35f0d7e8dca",
+      "prediction": {
+        "category": "infrastructure",
+        "confidence": 1.0,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.04
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-46-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "uzavření Smlouvy o\nvýpůjčce č. 255/36/2026 a Smlouvy o výpůjčce č.\n280/61/2026 mezi městem Litovel, na straně vypůjčitele,\na Vlastivědným muzeem v Olomouci, na straně půjčitele,\nna dobu 5 let, v předloženém znění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Smlouvy o výpůjčce - Muzeum Litovel a VMO",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "culture",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "704b827e75211a6541a09f447f29f020cab6095f2931f233fb10a39e79007804",
+      "prediction": {
+        "category": "culture",
+        "confidence": 1.0,
+        "second_category": "education",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.03
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-47-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "souhlasí"
+    ],
+    "subject": "se zněním a uzavřením\nDodatku č. 5 ke smlouvě mezi městem Litovel a A. H. o\nprovádění úklidových prací v prostorách knihovny.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Knihovna Litovel - dodatek ke smlouvě o úklidu",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "culture",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "a37f4fcb6fa58443028a2c3d86312fdd5ec97869a6453a49554f805ac36d9159",
+      "prediction": {
+        "category": "culture",
+        "confidence": 1.0,
+        "second_category": "sport",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.03
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-48-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "uzavření Dodatku č. 1 ke\nSmlouvě o dílo č. SML/0104/2026/VNI ze dne 9. 3. 2026\no provádění úklidových prací mezi městem Litovel a\nspolečností FORCORP GROUP spol. s r.o., se sídlem\nHodolanská 413/32, 779 00 Olomouc, IČ: 27841031, v\npředloženém znění, s účinností od 1. 1. 2027.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Navýšení ceny za úklidové služby budov úřadu",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "administration",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "4f5c13096f2d988e202241ec36a3096d0420a719358639047a011911fd056a66",
+      "prediction": {
+        "category": "administration",
+        "confidence": 1.0,
+        "second_category": "social",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.02
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-49-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "uzavření Dodatku č.1 ke\nSmlouvě o dílo ze dne 10. 2. 2026 na administraci\nopakované žádosti o dotaci na projekt \"Rekonstrukce\nSvatojánského mostu v Litovli\" se společností Osigeno\ns.r.o. – veřejné zakázky a dotace s.r.o., v předloženém\nznění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Dodatek č. 1 ke Smlouvě o dílo na administraci opakované žádosti o dotaci na projekt \"Rekonstrukce Svatojánského mostu v Litovli\"",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "transport",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "1647ae0e5b001fd779d2b7fb62dc99f727c79d8f25f3e632752a1430f0c352fb",
+      "prediction": {
+        "category": "transport",
+        "confidence": 0.99,
+        "second_category": "sport",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.05
       }
     },
     "term_id": "2026-2030",
@@ -110497,6 +111390,552 @@
     "budget_opatreni_approved": []
   },
   {
+    "id": "UR-50-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "uzavření Dodatku č. 2 ke\nSmlouvě o dílo na komplexní zajištění zadávacího řízení\nna dodavatele investičního záměru \"Instalace FVE na\nČOV Litovel\", výkonu TDS a dotačního managementu k\nakci \"Instalace fotovoltaické elektrárny na ČOV ve městě\nLitovel“ mezi SEVEn Energy s.r.o., IČO 27876829 a\nměstem Litovel, v předloženém znění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Dodatek č. 2 - komplexní zajištění služeb FVE na ČOV",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "infrastructure",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "7d64e3da0dbdacb5266f4db6a3830e51066eb94ffc976e7552119bd4d2729f08",
+      "prediction": {
+        "category": "infrastructure",
+        "confidence": 1.0,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.04
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-51-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "předložený Dodatek č. 2 ke\nSmlouvě o dílo uzavřené mezi městem Litovel a\nPONVIA CONSTRUCT s.r.o., jejímž předmětem je\nrealizace veřejné zakázky Rekonstrukce Svatojánského\nmostu v Litovli.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Dodatek č. 2 ke SoD Rekonstrukce Svatojánského mostu v Litovli",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "transport",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "7dcbb8d104e494ce3078d830d3af4ab790879d9dab105426f38df2bd4c937756",
+      "prediction": {
+        "category": "transport",
+        "confidence": 0.99,
+        "second_category": "sport",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.05
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-52-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "uzavření Smlouvy o dílo\nmezi městem Litovel jako objednatelem a společností\nOsigeno s.r.o.– veřejné zakázky a dotace s.r.o., pro\npodání žádosti o dotaci na stavební akci \"Muzeum\nLitovel – I. etapa – stavební úpravy“ v předloženém\nznění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Smlouva o dílo - zpracování žádosti o dotaci pro projekt \"Muzeum Litovel – I. etapa – stavební úpravy“",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "culture",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "ae39a6ff0f2240355c6db6e4cffac220fb88ddc0c06b8a4a3ea56edf2c32aeb2",
+      "prediction": {
+        "category": "culture",
+        "confidence": 1.0,
+        "second_category": "sport",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.03
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-53-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "uzavření Dodatku č.2 ke\nSmlouvě o dílo uzavřené mezi městem Litovel a\nspolečností Cash Trade s.r.o. k akci \"Unčovice -\nrekonstrukce komunikace západ\", v předloženém znění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Dodatek č.2 - \"Unčovice - rekonstrukce komunikace západ\"",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "transport",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "9579546be7bd4015c101dfd641a2060ae9e23b292b4b716d93561bb15c8f1126",
+      "prediction": {
+        "category": "transport",
+        "confidence": 0.99,
+        "second_category": "infrastructure",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.05
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-54-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "předložený Dodatek č. 2 ke\nSmlouvě o dílo mezi městem Litovel a Cash Trade s.r.o.,\njejímž předmětem je realizace veřejné zakázky Litovel -\nchodník Olomoucká.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Dodatek č. 2 ke SoD na akci Litovel - chodník Olomoucká",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "transport",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "06e47c9b2ad720625213c320ba0ce06de5f1631ea52afaf86e678ad9ed459a4e",
+      "prediction": {
+        "category": "transport",
+        "confidence": 0.99,
+        "second_category": "infrastructure",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.05
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-55-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "uzavření Dodatku č. 3 ke\nSmlouvě o dílo k akci „Část 2 – Odkanalizování a\nlikvidace OV v místní části Nová Ves\" mezi městem\nLitovel a Kanalizace a vodovod Litovel, správce\nspolečnosti STRABAG, a.s., druhý společník\nQUANTUM a.s., v předloženém znění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Dodatek č. 3 - \"Část 2 - Odkanalizování a likvidace OV v místní části Nová Ves\"",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "infrastructure",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "d3bda8152ca4f43c5bf1f47f03e34f4b721b725d09bf382a94502c2bbb2c7303",
+      "prediction": {
+        "category": "infrastructure",
+        "confidence": 1.0,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.04
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-56-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "uzavření Dodatku č. 4 ke\nSmlouvě o dílo k akci „Část 1 – Odkanalizování a\nlikvidace OV v místní části Savín a zásobování místní\nčásti Savín pitnou vodou“ mezi městem Litovel a\nKanalizace a vodovod Litovel, správce společnosti\nSTRABAG, a.s., druhý společník QUANTUM a.s., v\npředloženém znění",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Dodatek č. 4 - \"Část 1 – Odkanalizování a likvidace OV v místní části Savín a zásobování místní části Savín pitnou vodou\"",
+    "voting": {
+      "for": {
+        "count": 6,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 6 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "infrastructure",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "0a7823db00a959742c26439672170f3589b5beb36540744928d8ad0c045801d9",
+      "prediction": {
+        "category": "infrastructure",
+        "confidence": 1.0,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.04
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-57-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "Dodatek č. 19 ke Smlouvě\no dílo o provádění úklidových prací, uzavřené s panem Z.\nH., IČO 15397017, kterým se s účinností od 1. 1. 2027\nupravuje cena za poskytované úklidové služby v objektu\nPolikliniky Litovel, Kollárova 664/1, v předloženém\nznění.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Dodatek č. 19 ke Smlouvě o dílo o provádění úklidových prací (Poliklinika Litovel)",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "social",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "34c567b4d36460e6fc0ed296a759680c3329e53254c61a951f3f81e7e5e8651a",
+      "prediction": {
+        "category": "social",
+        "confidence": 0.97,
+        "second_category": "administration",
+        "second_confidence": 0.03,
+        "margin": 0.94,
+        "entropy": 0.15
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-58-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "bere na vědomí"
+    ],
+    "subject": "předložený materiál a\ndůvodovou zprávu k návrhu Rozpočtu města Litovel na\nrok 2027 připravenou k projednání v Zastupitelstvu\nměsta Litovel dne 10. 12. 2026 a doporučuje\nZastupitelstvu města Litovel přijmout usnesení dle\npřipravené důvodové zprávy.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Rozpočet města Litovel na rok 2027",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "finance",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "de6173fed1ea2b9332547ce9f42f62556fd5373cd804f5e9375493539fb1f6d8",
+      "prediction": {
+        "category": "finance",
+        "confidence": 1.0,
+        "second_category": "culture",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.03
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-59-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "bere na vědomí",
+      "schvaluje"
+    ],
+    "subject": null,
+    "items": [
+      {
+        "label": "a",
+        "text": "bere na vědomí důvodovou zprávu."
+      },
+      {
+        "label": "b",
+        "text": "schvaluje dle důvodové zprávy rozpočtové změny\n190/2026/RM až 191/2026/RM."
+      }
+    ],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Rozpočtové změny v kompetenci RM",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "finance",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "bd734ce3098c2941592aa3270e0e2d6dec131f679f892cad8a0c1a74805f4c99",
+      "prediction": {
+        "category": "finance",
+        "confidence": 1.0,
+        "second_category": "strategy",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.02
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [
+      {
+        "budget_change_id": "190/2026/RM",
+        "opatreni_id": "RO/20/2026",
+        "plain_title": "",
+        "affected_place": "",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "prijmy",
+          "vydaje"
+        ],
+        "row_count": 4
+      },
+      {
+        "budget_change_id": "191/2026/RM",
+        "opatreni_id": "RO/20/2026",
+        "plain_title": "povinné pojistné na sociální zabezpečení a příspěvek na státní pol. zam",
+        "affected_place": "povinné pojistné na sociální zabezpečení a příspěvek na státní pol. zam",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "vydaje"
+        ],
+        "row_count": 2
+      }
+    ],
+    "budget_opatreni_approved": []
+  },
+  {
     "id": "UR-6-1/26",
     "datum": "2026-11-12",
     "organ": "Rada města Litovel",
@@ -110519,6 +111958,535 @@
         "category": "property",
         "confidence": 1.0,
         "second_category": "education",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-60-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "bere na vědomí"
+    ],
+    "subject": "důvodovou zprávu\nvčetně příloh a doporučuje Zastupitelstvu města Litovel\nschválit rozpočtové změny 100/2026/ZM až\n108/2026/ZM dle předloženého návrhu.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Rozpočtové změny k projednání v ZM 10. 12. 2026",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "finance",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "e40b908b4d5025038f7e0cf4b264a73ae8d751e9a965f0944ae29e28ebdc77fa",
+      "prediction": {
+        "category": "finance",
+        "confidence": 1.0,
+        "second_category": "strategy",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.03
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-61-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "bere na vědomí"
+    ],
+    "subject": "důvodovou zprávu\nvčetně příloh a doporučuje Zastupitelstvu města Litovel\nschválit novelizaci statutu Fondu na obnovu vodovodů a\nkanalizací.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Fond rezerv na obnovu vodovodů a kanalizací - novelizace statutu fondu",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "infrastructure",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "b57f5e1f021d51ff552164804bb5403bc3efd7f296ad0d70ec6c19beed7e0d64",
+      "prediction": {
+        "category": "infrastructure",
+        "confidence": 0.99,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.04
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-62-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "bere na vědomí"
+    ],
+    "subject": "důvodovou zprávu a\nschvaluje předloženou Směrnici o řízení a kontrole\nveřejných financí.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Směrnice o řízení a kontrole veřejných financí",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "finance",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "8967deaa740d04ed74e6ca397df3912bbe50ecb42725efa171dff2f7486a3aed",
+      "prediction": {
+        "category": "finance",
+        "confidence": 1.0,
+        "second_category": "culture",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.03
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-63-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "změny účelově vázaných\npříspěvků na rok 2026 pro Základní školu Litovel,\nJungmannova 655, okres Olomouc, pro Základní školu\nLitovel, Vítězná 1250, okres Olomouc\na pro Základní školu a mateřskou školu Nasobůrky.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Změny ÚVP pro školské PO",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "education",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "3ceaae4709e7f7b3033fb78a9f5cbca2a89aaf3fc8ec30de14c1dd65acf1e478",
+      "prediction": {
+        "category": "education",
+        "confidence": 1.0,
+        "second_category": "culture",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.04
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-64-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "odpisový plán majetku\nZákladní školy Litovel, Vítězná 1250, okres Olomouc\npodle předloženého návrhu.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "ZŠ Vítězná - schválení odpisového plánu",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "education",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "972249193fe188c324bf8ad1e11535e99dd47909380fcaa1c64f1bdea1f36100",
+      "prediction": {
+        "category": "education",
+        "confidence": 0.99,
+        "second_category": "waste",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.04
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-65-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "odpisový plán majetku a\ntechnického zhodnocení budovy Školní jídelny Litovel,\npříspěvkové organizace podle předloženého návrhu.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "ŠJ Litovel - schválení odpisového plánu",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "education",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "8e107db1a58cf4f13c76086874a36c84a86f9459e5fb45f3779d9e911179adbf",
+      "prediction": {
+        "category": "education",
+        "confidence": 0.99,
+        "second_category": "waste",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.04
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-66-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "souhlasí"
+    ],
+    "subject": "s navrženou výší odměn pro\nředitele a ředitelky školských příspěvkových organizací\ndle důvodové zprávy.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Odměny ředitelů školských příspěvkových organizací",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "education",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "58779c97b54089a9a8aa0785ebf940bed4c0d3e92ac186fa9a4427a178d24ada",
+      "prediction": {
+        "category": "education",
+        "confidence": 0.99,
+        "second_category": "culture",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.05
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-67-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "souhlasí"
+    ],
+    "subject": "s přijetím majetku nepatrné\nhodnoty po zemřelém J. M.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Souhlas s vydáním majetku nepatrné hodnoty",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "4bdd07c0f399743c0296cf530978413e00cff98a9c4b94499816ae4c60b595ae",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "culture",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.02
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-68-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "pověřuje",
+      "schvaluje"
+    ],
+    "subject": null,
+    "items": [
+      {
+        "label": "a",
+        "text": "schvaluje ukončení veřejné sbírky konané z důvodu\nživelní události (povodeň září 2024) vedené na zvláštním\nbankovním účtu č. 131-2671490257/0100, u Komerční\nbanky a.s., osvědčení Krajského úřadu pro Olomoucký\nkraj ze dne 19.9.2024, č.j. KÚOK/109300/2024/OK/865,\nk datu 6.1.2027."
+      },
+      {
+        "label": "b",
+        "text": "pověřuje Útvar tajemníka ve spolupráci s Finančním\nodborem provedením příslušných legislativních kroků\n(včetně zrušení příslušného sbírkového účtu)."
+      }
+    ],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Ukončení veřejné sbírky",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "culture",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "48b91650744841a3aec6eda8bb74a329a9ee531c4dc8498d25a9451d04a04589",
+      "prediction": {
+        "category": "culture",
+        "confidence": 0.8,
+        "second_category": "administration",
+        "second_confidence": 0.19,
+        "margin": 0.61,
+        "entropy": 0.53
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-69-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": null,
+    "items": [
+      {
+        "label": "a",
+        "text": "schvaluje předložený Pořadník - seznam žadatelů o\nbyt města Litovel na r. 2027."
+      },
+      {
+        "label": "b",
+        "text": "schvaluje předložený Seznam vyřazených žádostí\nžadatelů o byt města Litovel a vyřazených žádostí o byt v\nobjektu č.p. 674/9 v Litovli, náměstí Svobody."
+      }
+    ],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Pořadník - seznam žadatelů o byt města Litovel na r. 2027 a seznam vyřazených žádostí",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "property",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "234245701149b8ef801f6b6365029a6e7f47f55bc8405d2de8b7545c4710c425",
+      "prediction": {
+        "category": "property",
+        "confidence": 1.0,
+        "second_category": "transport",
         "second_confidence": 0.0,
         "margin": 1.0,
         "entropy": 0.01
@@ -110565,6 +112533,551 @@
     "budget_opatreni_approved": []
   },
   {
+    "id": "UR-70-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "doporučuje"
+    ],
+    "subject": "Zastupitelstvu města\nLitovel",
+    "items": [
+      {
+        "label": "a",
+        "text": "pro rok 2026 schválit Mgr. Lubomíra Brozu určeným\nzastupitelem, který při pořizování územně plánovací\ndokumentace obce spolupracuje s pořizovatelem."
+      },
+      {
+        "label": "b",
+        "text": "pro rok 2026 schválit Mgr. Lubomíra Brozu jako\nzastupitele, který spolupracuje s pořizovatelem při\npořizování územní studie, která je podmínkou pro\nrozhodování v území podle § 81 odst. 4 zákona č.\n283/2021 Sb., stavební zákon, ve znění pozdějších\npředpisů."
+      },
+      {
+        "label": "c",
+        "text": "od data 1. 1. 2027 schválit Mgr. Lubomíra Brozu"
+      }
+    ],
+    "tail": "určeným zastupitelem, který při pořizování územního\nplánu, regulačního plánu nebo územní studie\nspolupracuje s pořizovatelem.",
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Pověřený zastupitel pro projednávání územního plánu",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "planning",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "17dd0a52ac822fea61a79148c59e32a93333df356134b95537b446473f8aaca7",
+      "prediction": {
+        "category": "planning",
+        "confidence": 0.68,
+        "second_category": "strategy",
+        "second_confidence": 0.22,
+        "margin": 0.46,
+        "entropy": 0.93
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-71-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "doporučuje"
+    ],
+    "subject": "Zastupitelstvu města\nLitovel přijmout usnesení ve znění: Zastupitelstvo města\nLitovel v souladu s § 132 odst. 1 zákona č. 283/2021 Sb.\nStavební zákon, ve znění účinném od 1. 1. 2027, přenáší\nna Radu města Litovel pravomoc schvalovat plánovací\nsmlouvy uzavírané městem Litovel podle stavebního\nzákona, s výjimkou plánovacích smluv obsahujících\nujednání, jejichž schválení je podle zákona vyhrazeno\nzastupitelstvu města. Toto pověření se vztahuje na\nschvalování plánovacích smluv v plném rozsahu\nstanoveném stavebním zákonem a nabývá účinnosti\ndnem 1.1.2027 (resp. nabytím účinnosti zákona č.\n215/2026 Sb. Zákon, kterým se mění zákon č. 283/2021\nSb., stavební zákon, ve znění pozdějších předpisů, a další\nsouvisející zákony).",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Plánovací smlouvy",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "administration",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "89c64d6caa0e0c0c7cbe5e99104caf0641f215b9a4479592dc8079fb49bec153",
+      "prediction": {
+        "category": "administration",
+        "confidence": 1.0,
+        "second_category": "social",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.02
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-72-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "doporučuje"
+    ],
+    "subject": "Zastupitelstvu města\nLitovel na návrh starosty města a v souladu s § 3 odst. 2\nzákona č. 553/1991 Sb., o obecní policii, ve znění\npozdějších předpisů, s účinností pověření od přijetí\ntohoto usnesení zastupitelstvem",
+    "items": [
+      {
+        "label": "a",
+        "text": "pověřit strážníka Městské policie Litovel, Bc.\nFrantiška Bartoška, Dis., nar. ███████████,\nplněním úkolů při řízení Městské policie Litovel,\nzejména organizací a koordinací činnosti městské policie,\nukládáním služebních úkolů strážníkům, kontrolou jejich\nplnění a zabezpečováním běžného chodu Městské policie\nLitovel (podrobný rozsah – pracovní náplň - stanoví\nosoba řídící obecní policii podle § 3 odst. 1 zákona o\nobecní policii). Pověřený strážník bude při výkonu této\nčinnosti používat označení „velitel Městské policie\nLitovel“."
+      },
+      {
+        "label": "b",
+        "text": "určit strážníka Bc. Zbyňka Čisconě, nar. ███████\n████, určeným strážníkem a pověřit jej pro dobu"
+      }
+    ],
+    "tail": "nepřítomnosti velitele Městské policie Litovel výkonem\ntěchto úkolů: organizace výkonu služby strážníků,\noperativní řízení a koordinace činnosti strážníků,\nschvalování běžných služebních záležitostí, zajištění\nsoučinnosti s Policií České republiky, Hasičským\nzáchranným sborem České republiky a dalšími složkami\nintegrovaného záchranného systému.",
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Pověření určeného stážníka vedením městské policie",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "security",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "e6152f5af587b74e5c987fff231191ea089380154263e1ebcbd931b490a997db",
+      "prediction": {
+        "category": "security",
+        "confidence": 0.99,
+        "second_category": "social",
+        "second_confidence": 0.01,
+        "margin": 0.98,
+        "entropy": 0.09
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-73-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "pověřuje",
+      "souhlasí"
+    ],
+    "subject": null,
+    "items": [
+      {
+        "label": "a",
+        "text": "souhlasí s doplněním systému platby za parkovné v\nhistorickém centru města dle důvodové zprávy."
+      },
+      {
+        "label": "b",
+        "text": "pověřuje Bc. Františka Bartoška, DiS. přípravou\nnového Nařízení o parkování v historickém centru města."
+      }
+    ],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Parkování v historickém centru města",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "sport",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "8ae921a52b9c1e5d1f08c2f0a1b6085c7f0a951624753785e95a8a1f00c02050",
+      "prediction": {
+        "category": "sport",
+        "confidence": 0.82,
+        "second_category": "transport",
+        "second_confidence": 0.08,
+        "margin": 0.74,
+        "entropy": 0.64
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-74-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "revokuje"
+    ],
+    "subject": "usnesení RM 2098/68 ze\ndne 19. 2. 2026.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "ZŠ Nasobůrky - přesun mezi fondy",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "administration",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "84b2b893c7d0a3a51e9085e0165dca8792b7795543d8dbe8f4a89ee65bc48fec",
+      "prediction": {
+        "category": "administration",
+        "confidence": 1.0,
+        "second_category": "social",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.02
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-75-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "souhlasí"
+    ],
+    "subject": "s rozdělením hospodářského\nvýsledku Základní školy a mateřské školy Nasobůrky za\nrok 2025 takto: souhlasí s převedením částky 585.043,24\nKč do rezervního fondu školy a s převedením částky\n100.000 Kč do fondu odměn.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [
+      "100.000 Kč",
+      "24\nKč"
+    ],
+    "source_format": "tabular",
+    "agenda_title": "ZŠ Nasobůrky - přesun mezi fondy",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "education",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "fec1e420e8a3fa6cebd2d4cd68f58f28d5958f21b1eb876f515262515c5700a3",
+      "prediction": {
+        "category": "education",
+        "confidence": 1.0,
+        "second_category": "waste",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.04
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-76-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "zřízení a složení Komise\npro energetiku s účinností od 11. 1. 2027: předseda: Ing.\nJan Fiala, členové: Ing. Helena Stoupová, Jan Kubáček,\nMgr. Lubomír Broza, Ing. Radovan Vašíček, Mgr. Iveta\nSeidlová.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Zřízení komisí rady města",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "infrastructure",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "dee1ec61a0a4179355a0ecd0bb311683ad3666fdb5733e10dbf6ca61c12be87a",
+      "prediction": {
+        "category": "infrastructure",
+        "confidence": 0.99,
+        "second_category": "transport",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.04
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-77-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "zřízení a složení Komise\npro dopravu s účinností od 11. 1. 2027: předseda: Mgr.\nJiří Konečný, členové: Ing. Radovan Vašíček, Ing. Pavel\nFilípek, Ing. Martin Benešl, Ing. David Pöschl,\nzapisovatel: Martin Kopečný.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Zřízení komisí rady města",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "transport",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "2672c033ae6a7569d99a48d3951c1639c7f4500b081b1c1f53d2e20ab790477b",
+      "prediction": {
+        "category": "transport",
+        "confidence": 0.99,
+        "second_category": "infrastructure",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.05
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-78-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "zřízení a složení Komise\nprevence kriminality a BESIP s účinností od 11. 1. 2027:\npředseda: Ing. Martin Benešl, členové: Ing. Ludmila\nZavadilová, Mgr. Jana Chmelařová, Mgr. Veronika\nČastulíková, Mgr. Kamila Baláková, zapisovatelka: Mgr.\nEliška Člupná.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Zřízení komisí rady města",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "security",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "a45be67adf9e88f7b41660a6ca889fae067a47879169b7f7d73e81a0506f276b",
+      "prediction": {
+        "category": "security",
+        "confidence": 0.99,
+        "second_category": "social",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.08
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-79-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "zřízení a složení Komise\nSPOZ s účinností od 11. 1. 2027: předseda: Bc. Zdeněk\nJančí, členové: Mgr. Simona Čapáková, Jaromír Jindra,\nJana Konečná, Zdeňka Čamková, Jitka Bartoňová, Marie\nMikešová, zapisovatelka: Petra Robenková.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Zřízení komisí rady města",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "administration",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "eded6bc330e79baff1ce7897c24a63cafa8025c8781b284b187eceae8d09340d",
+      "prediction": {
+        "category": "administration",
+        "confidence": 1.0,
+        "second_category": "sport",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.02
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
     "id": "UR-8-1/26",
     "datum": "2026-11-12",
     "organ": "Rada města Litovel",
@@ -110592,6 +113105,368 @@
         "second_confidence": 0.0,
         "margin": 1.0,
         "entropy": 0.01
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-80-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "zřízení a složení Komise\npro koncepci školství s účinností od 11. 1. 2027:\npředseda: Mgr. Tomáš Dědek, členové: Mgr. Eva\nHrachovcová, Mgr. Kateřina Faksa, Mgr. Michal\nRakowski, MBA, Ing. Ludmila Zavadilová.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Zřízení komisí rady města",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "education",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "f7008d86620cbdf1b4130609102b199ba7a43fe6762dbf0fd963760b8f844238",
+      "prediction": {
+        "category": "education",
+        "confidence": 0.99,
+        "second_category": "culture",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.05
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-81-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "zveřejnění předložené\nvýzvy k podání nabídky k veřejné zakázce malého\nrozsahu na poskytnutí služeb \"Senior taxi Litovel\" pro\nroky 2027-2028.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Schválení zveřejnění výzvy k podání nabídky k veřejné zakázce malého rozsahu \"Senior taxi Litovel\"",
+    "voting": {
+      "for": {
+        "count": 5,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 5 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "social",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "8496b8d5da9e0d5c3a0f6a705f1403ababccd76ed7ed5b7558ef036076f31887",
+      "prediction": {
+        "category": "social",
+        "confidence": 0.99,
+        "second_category": "security",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.05
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-82-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "schvaluje"
+    ],
+    "subject": "předložený Dodatek č. 1 ke\nSmlouvě o dílo SML/0297/2026/MH uzavřený mezi\nzhotovitelem, Zemní práce, zednictví, IČ: 75027895, a\nobjednatelem, městem Litovel, ve věci vybudování\nspodní stavby a technické infrastruktury pro následné\nosazení automatického modulu WC v parku Míru v\nLitovli.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Dodatek č. 1 ke Smlouvě o dílo SML/0297/2026/MH",
+    "voting": {
+      "for": {
+        "count": 6,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 6 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "administration",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "7f96377de5cc1c4ab1caf903953d0f98a8d529a8bfa769830429fabc1b5a1245",
+      "prediction": {
+        "category": "administration",
+        "confidence": 0.99,
+        "second_category": "sport",
+        "second_confidence": 0.0,
+        "margin": 0.99,
+        "entropy": 0.05
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [],
+    "budget_opatreni_approved": []
+  },
+  {
+    "id": "UR-83-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "bere na vědomí",
+      "schvaluje"
+    ],
+    "subject": null,
+    "items": [
+      {
+        "label": "a",
+        "text": "bere na vědomí důvodovou zprávu."
+      },
+      {
+        "label": "b",
+        "text": "schvaluje dle důvodové zprávy rozpočtovou změnu\n192/2026/RM."
+      }
+    ],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Rozpočtové změny v kompetenci RM II",
+    "voting": {
+      "for": {
+        "count": 6,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 6 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "finance",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "9e691f67eca8a99b5375a560f8c386b20de550e3c92176ca17fa3943e195fdb2",
+      "prediction": {
+        "category": "finance",
+        "confidence": 1.0,
+        "second_category": "strategy",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.02
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [
+      {
+        "budget_change_id": "192/2026/RM",
+        "opatreni_id": "RO/20/2026",
+        "plain_title": "Muzeum - oprava střechy a krovu - PD",
+        "affected_place": "Muzeum / oprava střechy a krovu",
+        "source": "text",
+        "match": "direct",
+        "section_types": [
+          "vydaje"
+        ],
+        "row_count": 9
+      }
+    ],
+    "budget_opatreni_approved": [
+      {
+        "opatreni_id": "RO/20/2026",
+        "source": "ro_header"
+      }
+    ]
+  },
+  {
+    "id": "UR-84-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "bere na vědomí",
+      "schvaluje"
+    ],
+    "subject": null,
+    "items": [
+      {
+        "label": "a",
+        "text": "bere na vědomí důvodovou zprávu."
+      },
+      {
+        "label": "b",
+        "text": "schvaluje dle důvodové zprávy rozpočtovou změnu\n193/2026/RM."
+      }
+    ],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Rozpočtové změny v kompetenci RM III",
+    "voting": {
+      "for": {
+        "count": 6,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 6 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "finance",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "0014ff554083196259e12375cf232431d7f7997ceb1c5d721a493cb2b6f70c92",
+      "prediction": {
+        "category": "finance",
+        "confidence": 1.0,
+        "second_category": "strategy",
+        "second_confidence": 0.0,
+        "margin": 1.0,
+        "entropy": 0.02
+      }
+    },
+    "term_id": "2026-2030",
+    "term_label": "Volební období 2026-2030",
+    "references_in": [],
+    "budget_change_links": [
+      {
+        "budget_change_id": "193/2026/RM",
+        "opatreni_id": "RO/20/2026",
+        "plain_title": "Školní jídelna - oprava jističů",
+        "affected_place": "Školní jídelna / oprava jističů",
+        "source": "text",
+        "match": "direct",
+        "section_types": [
+          "vydaje"
+        ],
+        "row_count": 2
+      }
+    ],
+    "budget_opatreni_approved": [
+      {
+        "opatreni_id": "RO/20/2026",
+        "source": "ro_header"
+      }
+    ]
+  },
+  {
+    "id": "UR-85-2/26",
+    "datum": "2026-12-03",
+    "organ": "Rada města Litovel",
+    "actions": [
+      "souhlasí"
+    ],
+    "subject": "s navrženou výší odměny\npro ředitelku Městského klubu Litovel dle důvodové\nzprávy.",
+    "items": [],
+    "tail": null,
+    "references_out": [],
+    "amounts": [],
+    "source_format": "tabular",
+    "agenda_title": "Odměna řediteli příspěvkové organizace",
+    "voting": {
+      "for": {
+        "count": 7,
+        "voters": null
+      },
+      "against": {
+        "count": 0,
+        "voters": []
+      },
+      "abstained": {
+        "count": 0,
+        "voters": []
+      },
+      "raw": "pro: 7 proti: 0 zdržel se: 0"
+    },
+    "classification": {
+      "category": "culture",
+      "source": "model",
+      "status": "classified",
+      "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+      "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+      "text_sha256": "bf712733f9b2b7c493ce4321b2bca6f7a8e311fe77f0f2a537475767a95e92d4",
+      "prediction": {
+        "category": "culture",
+        "confidence": 0.98,
+        "second_category": "sport",
+        "second_confidence": 0.01,
+        "margin": 0.97,
+        "entropy": 0.09
       }
     },
     "term_id": "2026-2030",

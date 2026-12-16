@@ -1,0 +1,285 @@
+{
+  "id": "RO/20/2026",
+  "number": 20,
+  "year": 2026,
+  "approval_date": "2026-12-03",
+  "approved_by": "Radou města Litovel",
+  "organ": "RM",
+  "meeting": {
+    "number": 2,
+    "type": "schůzi",
+    "date": "2026-12-03"
+  },
+  "source_resolutions": [
+    "UR-83-2/26",
+    "UR-84-2/26"
+  ],
+  "budget_change_ids": [
+    "190/2026/RM",
+    "191/2026/RM",
+    "192/2026/RM",
+    "193/2026/RM"
+  ],
+  "sections": [
+    {
+      "type": "prijmy",
+      "label": "Změny v příjmech",
+      "rows": [
+        {
+          "budget_change_id": "190/2026/RM",
+          "raw_codes": [
+            "4116",
+            "29014",
+            "41"
+          ],
+          "amount": "350 708,00",
+          "amount_value": 350708.0,
+          "description": "finanční příspěvek pro TS Litovel na obnovu, zajištění a výchovu lesních porostů do 40 let věku (RZ 190/2026/RM"
+        },
+        {
+          "budget_change_id": "190/2026/RM",
+          "raw_codes": [
+            "4116",
+            "29015",
+            "41"
+          ],
+          "amount": "47 230,00",
+          "amount_value": 47230.0,
+          "description": "finanční příspěvek pro TS Litovel na ekologické a k přírodě šetrné technologie při hospodaření v lesích (RZ 190/2026/RM"
+        }
+      ]
+    },
+    {
+      "type": "vydaje",
+      "label": "Změny ve výdajích",
+      "rows": [
+        {
+          "budget_change_id": "190/2026/RM",
+          "raw_codes": [
+            "3639",
+            "5336",
+            "29014",
+            "41",
+            "3 000 000"
+          ],
+          "amount": "350 708,00",
+          "amount_value": 350708.0,
+          "description": "Finanční příspěvek pro TS Litovel na obnovu, zajištění a výchovu lesních porostů do 40 let věku - převod příjemci (RZ 190/2026/RM"
+        },
+        {
+          "budget_change_id": "190/2026/RM",
+          "raw_codes": [
+            "3639",
+            "5336",
+            "29015",
+            "41",
+            "3 000 000"
+          ],
+          "amount": "47 230,00",
+          "amount_value": 47230.0,
+          "description": "finanční příspěvek pro TS Litovel na ekologické a k přírodě šetrné technologie při hospodaření v lesích - převod příjemci (RZ 190/2026/RM"
+        },
+        {
+          "budget_change_id": "191/2026/RM",
+          "raw_codes": [
+            "5311",
+            "5011",
+            "1 000 000"
+          ],
+          "amount": "-295 860,00",
+          "amount_value": -295860.0,
+          "description": "platy zam-ců v pracovním poměru (RZ 191/2026/RM"
+        },
+        {
+          "budget_change_id": "191/2026/RM",
+          "raw_codes": [
+            "5311",
+            "5031",
+            "1 000 000"
+          ],
+          "amount": "295 860,00",
+          "amount_value": 295860.0,
+          "description": "povinné pojistné na sociální zabezpečení a příspěvek na státní pol. zam. (RZ 191/2026/RM"
+        },
+        {
+          "budget_change_id": "192/2026/RM",
+          "raw_codes": [
+            "3315",
+            "5041",
+            "18 000 000"
+          ],
+          "amount": "-10 000,00",
+          "amount_value": -10000.0,
+          "description": "Muzeum - odměny za užití duševního vlastnictví (192/2026/RM"
+        },
+        {
+          "budget_change_id": "192/2026/RM",
+          "raw_codes": [
+            "3315",
+            "5136",
+            "18 000 000"
+          ],
+          "amount": "-5 000,00",
+          "amount_value": -5000.0,
+          "description": "Muzeum - knihy, učební pomůcky, tisk (RZ 192/2026/RM"
+        },
+        {
+          "budget_change_id": "192/2026/RM",
+          "raw_codes": [
+            "3315",
+            "5137",
+            "18 000 000"
+          ],
+          "amount": "-140 000,00",
+          "amount_value": -140000.0,
+          "description": "Muzeum - DDHM (RZ 192/2026/RM"
+        },
+        {
+          "budget_change_id": "192/2026/RM",
+          "raw_codes": [
+            "3315",
+            "5151",
+            "18 000 000"
+          ],
+          "amount": "-10 000,00",
+          "amount_value": -10000.0,
+          "description": "Muzeum - studená voda (RZ 192/2026/RM"
+        },
+        {
+          "budget_change_id": "192/2026/RM",
+          "raw_codes": [
+            "3315",
+            "5153",
+            "18 000 000"
+          ],
+          "amount": "-15 000,00",
+          "amount_value": -15000.0,
+          "description": "Muzeum - plyn depozitář (RZ 192/2026/RM"
+        },
+        {
+          "budget_change_id": "192/2026/RM",
+          "raw_codes": [
+            "3315",
+            "5166",
+            "18 000 000"
+          ],
+          "amount": "-5 000,00",
+          "amount_value": -5000.0,
+          "description": "Muzeum - konzultační, poradenské a právní služby (RZ 192/2026/RM"
+        },
+        {
+          "budget_change_id": "192/2026/RM",
+          "raw_codes": [
+            "3315",
+            "5167",
+            "18 000 000"
+          ],
+          "amount": "-5 000,00",
+          "amount_value": -5000.0,
+          "description": "Muzeum - služby školení a vzdělávání (RZ 192/2026/RM"
+        },
+        {
+          "budget_change_id": "192/2026/RM",
+          "raw_codes": [
+            "3315",
+            "5171",
+            "18 000 000"
+          ],
+          "amount": "-117 007,25",
+          "amount_value": -117007.25,
+          "description": "Muzeum - opravy a udržování (RZ 192/2026/RM"
+        },
+        {
+          "budget_change_id": "193/2026/RM",
+          "raw_codes": [
+            "3613",
+            "5901",
+            "4 000 000"
+          ],
+          "amount": "-70 000,00",
+          "amount_value": -70000.0,
+          "description": "OŠKS - rezerva (RZ 193/2026/RM"
+        },
+        {
+          "budget_change_id": "193/2026/RM",
+          "raw_codes": [
+            "3141",
+            "5171",
+            "50",
+            "4 000 000"
+          ],
+          "amount": "70 000,00",
+          "amount_value": 70000.0,
+          "description": "Školní jídelna - oprava jističů (RZ 193/2026/RM"
+        },
+        {
+          "budget_change_id": "192/2026/RM",
+          "raw_codes": [
+            "3322",
+            "5169",
+            "18",
+            "003",
+            "670"
+          ],
+          "amount": "307 007,25",
+          "amount_value": 307007.25,
+          "description": "Muzeum - oprava střechy a krovu - PD (RZ 192/2026/RM"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Rozpočtová změna č. 190/2026/RM",
+      "text": "Dne 25.11.2026 obdrželo město Litovel rozhodnutí týkající se finančního příspěvku pro TS Litovel na obnovu, zajištění a výchovu lesních porostů do 40 let věku (350 708,00 Kč) a na ekologické a k přírodě šetrné technologie při hospodaření v lesích (47 230,00 Kč"
+    },
+    {
+      "title": "Rozpočtová změna č. 191/2026/RM",
+      "text": "Rozpočtová změna řešící úpravu položek týkající se platů a obdobných a souvisejících výdajů."
+    },
+    {
+      "title": "Rozpočtová změna č. 192/2026/RM",
+      "text": "Dne 30.11.2026 byla na finanční odbor doručena faktura za zpracování projektové dokumentace na akci Muzeum Litovel - oprava střechy a krovu. Jelikož je budova Muzea zapsaná v seznamu kulturních památek ČR, patří tento výdaj na odpa 3322 – Zachování a obnova kulturních památek."
+    },
+    {
+      "title": "Rozpočtová změna č. 193/2026/RM",
+      "text": "Dne 3.12.2026 kontaktovala vedoucí školní jídelny Studentů vedoucího OŠKS ohledně výpadku jističů. Tento problém je nutné řešit. OŠKS má ve svém rozpočtu rozpočtovanou rezervu, avšak na odpa 3613 – Nebytové hospodářství. Výdaje související se školní jídelnou patří dle rozpočtové skladby na odpa 3141 – Školní stravování."
+    }
+  ],
+  "source_pdf": "resources/rozpoctova-opatreni/rozpoctove_opatreni_c._20_2026_dne_3._prosince_2026.pdf",
+  "text_raw": "Město Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\nRozpočtové opatření č. 20/2026 schválené Radou města Litovel\ndne 3. prosince 2026\nRozpočtové opatření bylo schváleno na 2. schůzi Rady města Litovel dne 3. prosince 2026 na základě usnesení UR-59-\n2/26, UR-83-2/26, UR-84-2/26.\nZměny v příjmech:\nODPA POL UZ PJ NÁSTROJ ORJ ORG Kč Popis\nfinanční příspěvek pro TS Litovel na\n4116 29014 41 350 708,00 obnovu, zajištění a výchovu lesních\nporostů do 40 let věku (RZ 190/2026/RM)\nfinanční příspěvek pro TS Litovel na\nekologické a k přírodě šetrné technologie\n4116 29015 41 47 230,00\npři hospodaření v lesích (RZ\n190/2026/RM)\nZměny ve výdajích:\nODPA POL UZ PJ NÁSTROJ ORJ ORG Kč Popis\nFinanční příspěvek pro TS Litovel na\nobnovu, zajištění a výchovu lesních\n3639 5336 29014 41 3 000 000 350 708,00\nporostů do 40 let věku - převod příjemci\n(RZ 190/2026/RM)\nfinanční příspěvek pro TS Litovel na\nekologické a k přírodě šetrné technologie\n3639 5336 29015 41 3 000 000 47 230,00\npři hospodaření v lesích - převod příjemci\n(RZ 190/2026/RM)\nplaty zam-ců v pracovním poměru (RZ\n5311 5011 1 000 000 -295 860,00\n191/2026/RM)\npovinné pojistné na sociální zabezpečení\n5311 5031 1 000 000 295 860,00 a příspěvek na státní pol. zam. (RZ\n191/2026/RM)\nMuzeum - odměny za užití duševního\n3315 5041 18 000 000 -10 000,00\nvlastnictví (192/2026/RM)\nMuzeum - knihy, učební pomůcky, tisk\n3315 5136 18 000 000 -5 000,00\n(RZ 192/2026/RM)\n3315 5137 18 000 000 -140 000,00 Muzeum - DDHM (RZ 192/2026/RM)\nMuzeum - studená voda (RZ\n3315 5151 18 000 000 -10 000,00\n192/2026/RM)\nMuzeum - plyn depozitář (RZ\n3315 5153 18 000 000 -15 000,00\n192/2026/RM)\nMuzeum - konzultační, poradenské a\n3315 5166 18 000 000 -5 000,00\nprávní služby (RZ 192/2026/RM)\nMuzeum - služby školení a vzdělávání\n3315 5167 18 000 000 -5 000,00\n(RZ 192/2026/RM)\nMuzeum - opravy a udržování (RZ\n3315 5171 18 000 000 -117 007,25\n192/2026/RM)\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\nMuzeum - oprava střechy a krovu - PD\n3322 5169 18 003 670 307 007,25\n(RZ 192/2026/RM)\n3613 5901 4 000 000 -70 000,00 OŠKS - rezerva (RZ 193/2026/RM)\nŠkolní jídelna - oprava jističů (RZ\n3141 5171 50 4 000 000 70 000,00\n193/2026/RM)\nRozpočtová změna č. 190/2026/RM\nDne 25.11.2026 obdrželo město Litovel rozhodnutí týkající se finančního příspěvku pro TS Litovel na obnovu, zajištění\na výchovu lesních porostů do 40 let věku (350 708,00 Kč) a na ekologické a k přírodě šetrné technologie při hospodaření\nv lesích (47 230,00 Kč)\nRozpočtová změna č. 191/2026/RM\nRozpočtová změna řešící úpravu položek týkající se platů a obdobných a souvisejících výdajů.\nRozpočtová změna č. 192/2026/RM\nDne 30.11.2026 byla na finanční odbor doručena faktura za zpracování projektové dokumentace na akci Muzeum\nLitovel - oprava střechy a krovu. Jelikož je budova Muzea zapsaná v seznamu kulturních památek ČR, patří tento výdaj\nna odpa 3322 – Zachování a obnova kulturních památek.\nRozpočtová změna č. 193/2026/RM\nDne 3.12.2026 kontaktovala vedoucí školní jídelny Studentů vedoucího OŠKS ohledně výpadku jističů. Tento problém\nje nutné řešit. OŠKS má ve svém rozpočtu rozpočtovanou rezervu, avšak na odpa 3613 – Nebytové hospodářství. Výdaje\nsouvisející se školní jídelnou patří dle rozpočtové skladby na odpa 3141 – Školní stravování.\nVe Zveřejněném rozpočtovém opatření mohou být napraveny administrativní pochybení zjištěná při pořizování do\nIS GINIS, tyto případné provedené nápravy nemají vliv na původní charakter a finanční objem záměrů přijatých\nschvalujícím orgánem.\nDo listinné podoby je možno nahlédnout v kanceláři vedoucího finančního odboru Městského úřadu v Litovli.\nZpracovala: Ing. Veronika Haplová\nreferentka finančního odboru\nSchválil: Ing. Jaromír Kolář\nvedoucí finančního odboru\nV Litovli 15.12.2026\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100",
+  "resolution_links": [
+    {
+      "resolution_id": "UR-83-2/26",
+      "relation": "approves_opatreni",
+      "source": "ro_header"
+    },
+    {
+      "resolution_id": "UR-84-2/26",
+      "relation": "approves_opatreni",
+      "source": "ro_header"
+    },
+    {
+      "resolution_id": "UR-59-2/26",
+      "relation": "mentions_budget_change",
+      "budget_change_ids": [
+        "190/2026/RM",
+        "191/2026/RM"
+      ]
+    },
+    {
+      "resolution_id": "UR-83-2/26",
+      "relation": "mentions_budget_change",
+      "budget_change_ids": [
+        "192/2026/RM"
+      ]
+    },
+    {
+      "resolution_id": "UR-84-2/26",
+      "relation": "mentions_budget_change",
+      "budget_change_ids": [
+        "193/2026/RM"
+      ]
+    }
+  ]
+}

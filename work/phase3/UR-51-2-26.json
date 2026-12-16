@@ -1,0 +1,46 @@
+{
+  "id": "UR-51-2/26",
+  "datum": "2026-12-03",
+  "organ": "Rada města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "předložený Dodatek č. 2 ke\nSmlouvě o dílo uzavřené mezi městem Litovel a\nPONVIA CONSTRUCT s.r.o., jejímž předmětem je\nrealizace veřejné zakázky Rekonstrukce Svatojánského\nmostu v Litovli.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Dodatek č. 2 ke SoD Rekonstrukce Svatojánského mostu v Litovli",
+  "voting": {
+    "for": {
+      "count": 7,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 7 proti: 0 zdržel se: 0"
+  },
+  "classification": {
+    "category": "transport",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "7dcbb8d104e494ce3078d830d3af4ab790879d9dab105426f38df2bd4c937756",
+    "prediction": {
+      "category": "transport",
+      "confidence": 0.99,
+      "second_category": "sport",
+      "second_confidence": 0.0,
+      "margin": 0.99,
+      "entropy": 0.05
+    }
+  }
+}
