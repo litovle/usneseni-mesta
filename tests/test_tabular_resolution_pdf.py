@@ -8,6 +8,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from pdfplumber.page import Page
+
 from phase1_parse_pdf import main, parse_pdf
 from phase2_resolution_analysis import process_usneseni
 from phase3_resolve_references import process_resolutions
@@ -75,6 +77,15 @@ class VotingTest(unittest.TestCase):
 
 
 class TabularResolutionPdfTest(unittest.TestCase):
+    def test_actual_council_pdf_with_wrapped_ids_uses_table_columns(self):
+        records, error = parse_pdf(ROOT / "tests/fixtures/tabular_rm_2_2026.pdf")
+        self.assertIsNone(error)
+        self.assertEqual([record["id"] for record in records], [f"UR-{n}-2/26" for n in range(33, 86)])
+        self.assertEqual({record["datum"] for record in records}, {"2026-12-03"})
+        self.assertEqual({record["organ"] for record in records}, {"Rada města Litovel"})
+        self.assertEqual(records[0]["voting"]["for"]["count"], 7)
+        self.assertIn("33/2", records[2]["text_raw"])
+
     def test_actual_two_column_council_pdf_uses_meeting_date_from_notice_filename(self):
         records, error = parse_pdf(COUNCIL_PDF)
         self.assertIsNone(error)
@@ -228,6 +239,21 @@ class TabularResolutionPdfTest(unittest.TestCase):
 
         with self.assertRaisesRegex(ValueError, "nesouhlasí"):
             parse_pages([Page()])
+
+    def test_wrapped_row_missing_from_extracted_table_stops_pdf_import(self):
+        extract_tables = Page.extract_tables
+
+        def drop_first_resolution(page, *args, **kwargs):
+            tables = extract_tables(page, *args, **kwargs)
+            if page.page_number == 1:
+                tables[0].pop(1)
+            return tables
+
+        with patch.object(Page, "extract_tables", drop_first_resolution):
+            records, error = parse_pdf(ROOT / "tests/fixtures/tabular_rm_2_2026.pdf")
+
+        self.assertEqual(records, [])
+        self.assertRegex(error, r"nesouhlasí.*UR-33-2/26")
 
     def test_analysis_preserves_organs_actions_and_original_item_text(self):
         raw = parse_tables([[HEADER, row(body="a) Zastupitelstvo města Litovel neschvaluje prodej pozemku.\nb) Zastupitelstvo města Litovel revokuje usnesení UZ-2-1/26.")]])[0]

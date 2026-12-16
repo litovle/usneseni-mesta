@@ -12,6 +12,7 @@ except ImportError:
 ORGANS = {"R": "Rada města Litovel", "Z": "Zastupitelstvo města Litovel"}
 HEADERS = {"číslo usnesení": "id", "text usnesení": "text", "datum jednání": "date",
            "hlasování": "voting"}
+WRAPPED_ID_START_RE = re.compile(r"^[^\S\r\n]*U[RZ]-\d+-(?=\s|$)", re.IGNORECASE | re.MULTILINE)
 BODY_RE = re.compile(r"Text\s+přijatého\s+usnesení\s*:\s*", re.IGNORECASE)
 VOTE_GROUP_RE = re.compile(r"\b(proti|pro|zdr[žz]el\s+se)\s*:", re.IGNORECASE)
 VOTE_COUNT_RE = re.compile(r"(?:\((\d+)\)|(\d+))(?=\s|$|[,;])")
@@ -23,8 +24,8 @@ def is_tabular_resolution_pdf(text: str) -> bool:
     folded = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     folded = " ".join(folded.split())
     # Wrapped headings can interleave; date and voting columns may be absent.
-    return bool(PREFIXED_ID_RE.search(text)) and all(
-        label in folded for label in ("cislo", "text usneseni")
+    return all(label in folded for label in ("cislo", "text usneseni")) and bool(
+        PREFIXED_ID_RE.search(text) or WRAPPED_ID_START_RE.search(text)
     )
 
 
@@ -106,7 +107,8 @@ def parse_tables(tables, extra: dict | None = None, *, meeting_date: str | None 
         for row in table[1:]:
             if len(row) != len(table[0]):
                 raise ValueError("Nesouhlasí počet sloupců tabulky usnesení")
-            label = cell_text(row[columns["id"]])
+            # Narrow columns can wrap the identifier after a hyphen.
+            label = re.sub(r"(?<=-)\s+(?=\d)", "", cell_text(row[columns["id"]]))
             text = (row[columns["text"]] or "").strip()
             row_date = cell_text(row[columns["date"]]) if "date" in columns else ""
             voting = (row[columns["voting"]] or "").strip() if "voting" in columns else ""
@@ -165,6 +167,33 @@ def parse_tables(tables, extra: dict | None = None, *, meeting_date: str | None 
     return records
 
 
+def wrapped_ids_from_page(page) -> set[str]:
+    words = page.extract_words()
+    heading = next((word for word in words if word["text"].lower() == "číslo"), None)
+    if heading is None:
+        return set()
+
+    # Follow the left-aligned ID fragments by position. Plain text interleaves
+    # the decision, date and voting columns between the two fragments.
+    column_words = [
+        word for word in words
+        if word["x0"] < heading["x1"] and word["top"] >= heading["bottom"]
+    ]
+    identifiers = set()
+    for start in column_words:
+        if not WRAPPED_ID_START_RE.fullmatch(start["text"]):
+            continue
+        line_height = start["bottom"] - start["top"]
+        for end in column_words:
+            if not (0 <= end["top"] - start["bottom"] <= line_height
+                    and abs(end["x0"] - start["x0"]) <= 2):
+                continue
+            identifier = start["text"] + end["text"]
+            if PREFIXED_ID_RE.fullmatch(identifier):
+                identifiers.add(identifier)
+    return identifiers
+
+
 def parse_pages(pages, extra: dict | None = None, *, meeting_date: str | None = None) -> list[dict]:
     clean_pages = [page.dedupe_chars() for page in pages]
     tables = (table for page in clean_pages for table in page.extract_tables())
@@ -172,10 +201,14 @@ def parse_pages(pages, extra: dict | None = None, *, meeting_date: str | None = 
     # Row headings in the text also catch tables or pages missed by table extraction.
     expected = set()
     for page in clean_pages:
-        for line in (page.extract_text() or "").splitlines():
+        text = page.extract_text() or ""
+        if WRAPPED_ID_START_RE.search(text):
+            expected.update(wrapped_ids_from_page(page))
+        for line in text.splitlines():
             match = PREFIXED_ID_RE.match(line.strip())
             if match and re.match(r"\s+Bod\s+programu\s*:", line.strip()[match.end():], re.IGNORECASE):
                 expected.add(match.group())
-    if expected - {record["id"] for record in records}:
-        raise ValueError("Čísla usnesení v textu a tabulkách PDF nesouhlasí")
+    missing = expected - {record["id"] for record in records}
+    if missing:
+        raise ValueError("Čísla usnesení v textu a tabulkách PDF nesouhlasí: " + ", ".join(sorted(missing)))
     return records
