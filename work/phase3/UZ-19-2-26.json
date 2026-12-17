@@ -1,0 +1,66 @@
+{
+  "id": "UZ-19-2/26",
+  "datum": "2026-12-10",
+  "organ": "Zastupitelstvo města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "zveřejnění záměru\nprodeje budovy č.p. 31 stojící na pozemku parc.č. st. 25 k.ú.\nChudobín, vč. pozemku, v předloženém znění.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Záměr prodeje budovy č.p. 31 k.ú. Chudobín",
+  "voting": {
+    "for": {
+      "count": 13,
+      "voters": [
+        "Ing. Martin Benešl",
+        "Mgr. Lubomír Broza",
+        "Mgr. Kateřina Faksa",
+        "MUDr. Dajána Dvorská",
+        "Mgr. Eva Hrachovcová",
+        "Bc. Zdeněk Jančí",
+        "Jiří Kohout, DiS.",
+        "Viktor Kohout",
+        "Michaela Spannbauer",
+        "Ludmila Zavadilová",
+        "Karel Zmund",
+        "Alena Albrechtová",
+        "Ing. Hana Zlámalová Krumniklová"
+      ]
+    },
+    "against": {
+      "count": 1,
+      "voters": [
+        "Mgr. Inka Koutná"
+      ]
+    },
+    "abstained": {
+      "count": 3,
+      "voters": [
+        "Aleš Hubáček",
+        "Ing. Zdeněk Potužák",
+        "Mgr. Michal Rakowski, MBA"
+      ]
+    },
+    "raw": "pro: (13) Ing. Martin Benešl, Mgr. Lubomír\nBroza, Mgr. Kateřina Faksa, MUDr. Dajána\nDvorská, Mgr. Eva Hrachovcová, Bc. Zdeněk\nJančí, Jiří Kohout, DiS., Viktor Kohout,\nMichaela Spannbauer, Ludmila Zavadilová,\nKarel Zmund, Alena Albrechtová, Ing. Hana\nZlámalová Krumniklová proti: (1) Mgr. Inka\nKoutná zdržel se: (3) Aleš Hubáček, Ing.\nZdeněk Potužák, Mgr. Michal Rakowski, MBA"
+  },
+  "classification": {
+    "category": "property",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "52e0acdddf8680d63e4836d577cbf4ba2c6df15652e7211adf7e8d5827eac8f3",
+    "prediction": {
+      "category": "property",
+      "confidence": 1.0,
+      "second_category": "transport",
+      "second_confidence": 0.0,
+      "margin": 1.0,
+      "entropy": 0.01
+    }
+  }
+}

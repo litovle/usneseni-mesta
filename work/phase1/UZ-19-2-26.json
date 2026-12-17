@@ -1,0 +1,43 @@
+{
+  "id": "UZ-19-2/26",
+  "datum": "2026-12-10",
+  "organ": "Zastupitelstvo města Litovel",
+  "text_raw": "Zastupitelstvo města Litovel schvaluje zveřejnění záměru\nprodeje budovy č.p. 31 stojící na pozemku parc.č. st. 25 k.ú.\nChudobín, vč. pozemku, v předloženém znění.",
+  "source_format": "tabular",
+  "agenda_title": "Záměr prodeje budovy č.p. 31 k.ú. Chudobín",
+  "voting": {
+    "for": {
+      "count": 13,
+      "voters": [
+        "Ing. Martin Benešl",
+        "Mgr. Lubomír Broza",
+        "Mgr. Kateřina Faksa",
+        "MUDr. Dajána Dvorská",
+        "Mgr. Eva Hrachovcová",
+        "Bc. Zdeněk Jančí",
+        "Jiří Kohout, DiS.",
+        "Viktor Kohout",
+        "Michaela Spannbauer",
+        "Ludmila Zavadilová",
+        "Karel Zmund",
+        "Alena Albrechtová",
+        "Ing. Hana Zlámalová Krumniklová"
+      ]
+    },
+    "against": {
+      "count": 1,
+      "voters": [
+        "Mgr. Inka Koutná"
+      ]
+    },
+    "abstained": {
+      "count": 3,
+      "voters": [
+        "Aleš Hubáček",
+        "Ing. Zdeněk Potužák",
+        "Mgr. Michal Rakowski, MBA"
+      ]
+    },
+    "raw": "pro: (13) Ing. Martin Benešl, Mgr. Lubomír\nBroza, Mgr. Kateřina Faksa, MUDr. Dajána\nDvorská, Mgr. Eva Hrachovcová, Bc. Zdeněk\nJančí, Jiří Kohout, DiS., Viktor Kohout,\nMichaela Spannbauer, Ludmila Zavadilová,\nKarel Zmund, Alena Albrechtová, Ing. Hana\nZlámalová Krumniklová proti: (1) Mgr. Inka\nKoutná zdržel se: (3) Aleš Hubáček, Ing.\nZdeněk Potužák, Mgr. Michal Rakowski, MBA"
+  }
+}

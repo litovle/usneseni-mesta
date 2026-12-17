@@ -1,0 +1,23 @@
+{
+  "id": "UR-87-3/26",
+  "datum": "2026-12-17",
+  "organ": "Rada města Litovel",
+  "text_raw": "Rada města Litovel:\na) bere na vědomí důvodovou zprávu.\nb) schvaluje dle důvodové zprávy rozpočtovou změnu\n194/2026/RM.",
+  "source_format": "tabular",
+  "agenda_title": "Rozpočtové změny v kompetenci RM",
+  "voting": {
+    "for": {
+      "count": 6,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 6 proti: 0 zdržel se: 0"
+  }
+}

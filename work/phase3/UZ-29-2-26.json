@@ -1,0 +1,74 @@
+{
+  "id": "UZ-29-2/26",
+  "datum": "2026-12-10",
+  "organ": "Zastupitelstvo města Litovel",
+  "actions": [
+    "pověřuje",
+    "určuje"
+  ],
+  "subject": null,
+  "items": [
+    {
+      "label": "a",
+      "text": "pověřuje strážníka Městské policie Litovel, Bc. Františka\nBartoška, Dis., nar. █​█​█​█​█​█​█​█​█​█​█,​ plněním úkolů při řízení\nMěstské policie Litovel, zejména organizací a koordinací\nčinnosti městské policie, ukládáním služebních úkolů\nstrážníkům, kontrolou jejich plnění a zabezpečováním běžného\nchodu Městské policie Litovel (podrobný rozsah – pracovní\nnáplň - stanoví osoba řídící obecní policii podle § 3 odst. 1\nzákona o obecní policii). Pověřený strážník bude při výkonu této\nčinnosti používat označení \"velitel Městské policie Litovel\"."
+    },
+    {
+      "label": "b",
+      "text": "určuje strážníka Bc. Zbyňka Čisconě, nar. █​█​█​█​█​█​█​█​█​█​█,​\nurčeným strážníkem a pověřuje jej po dobu nepřítomnosti\nvelitele Městské policie Litovel výkonem těchto úkolů:\norganizace výkonu služby strážníků, operativní řízení a\nkoordinace činnosti strážníků, schvalování běžných služebních\nzáležitostí, zajištění součinnosti s Policií České republiky,\nHasičským záchranným sborem České republiky a dalšími\nsložkami integrovaného záchranného systému."
+    }
+  ],
+  "tail": null,
+  "references_out": [],
+  "amounts": [],
+  "source_format": "tabular",
+  "agenda_title": "Pověření určeného strážníka vedením městské policie",
+  "voting": {
+    "for": {
+      "count": 17,
+      "voters": [
+        "Ing. Martin Benešl",
+        "Mgr. Lubomír Broza",
+        "Mgr. Kateřina Faksa",
+        "MUDr. Dajána Dvorská",
+        "Mgr. Eva Hrachovcová",
+        "Aleš Hubáček",
+        "Bc. Zdeněk Jančí",
+        "Jiří Kohout, DiS.",
+        "Viktor Kohout",
+        "Ing. Zdeněk Potužák",
+        "Michaela Spannbauer",
+        "Ludmila Zavadilová",
+        "Karel Zmund",
+        "Alena Albrechtová",
+        "Mgr. Inka Koutná",
+        "Mgr. Michal Rakowski, MBA",
+        "Ing. Hana Zlámalová Krumniklová"
+      ]
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: (17) Ing. Martin Benešl, Mgr. Lubomír\nBroza, Mgr. Kateřina Faksa, MUDr. Dajána\nDvorská, Mgr. Eva Hrachovcová, Aleš\nHubáček, Bc. Zdeněk Jančí, Jiří Kohout, DiS.,\nViktor Kohout, Ing. Zdeněk Potužák,\nMichaela Spannbauer, Ludmila Zavadilová,\nKarel Zmund, Alena Albrechtová, Mgr. Inka\nKoutná, Mgr. Michal Rakowski, MBA, Ing.\nHana Zlámalová Krumniklová proti: (0) zdržel\nse: (0)"
+  },
+  "classification": {
+    "category": "security",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "9545d84077e8f7016a69deb75193685dc977ff10ac07aef6500d56fed3e20f23",
+    "prediction": {
+      "category": "security",
+      "confidence": 0.99,
+      "second_category": "social",
+      "second_confidence": 0.01,
+      "margin": 0.98,
+      "entropy": 0.08
+    }
+  }
+}

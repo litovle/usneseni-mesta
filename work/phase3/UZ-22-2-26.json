@@ -1,0 +1,67 @@
+{
+  "id": "UZ-22-2/26",
+  "datum": "2026-12-10",
+  "organ": "Zastupitelstvo města Litovel",
+  "actions": [
+    "schvaluje"
+  ],
+  "subject": "uzavření smlouvy v\npředloženém znění mezi městem Litovel a spolkem TJ Tatran\nLitovel, Litovel, z. s. o poskytnutí dotace ve výši 200 000 Kč na\núdržbu sportovního areálu kopané v roce 2026.",
+  "items": [],
+  "tail": null,
+  "references_out": [],
+  "amounts": [
+    "200 000 Kč"
+  ],
+  "source_format": "tabular",
+  "agenda_title": "TJ Tatran Litovel - schválení smlouvy na finanční příspěvek",
+  "voting": {
+    "for": {
+      "count": 16,
+      "voters": [
+        "Ing. Martin Benešl",
+        "Mgr. Lubomír Broza",
+        "Mgr. Kateřina Faksa",
+        "MUDr. Dajána Dvorská",
+        "Mgr. Eva Hrachovcová",
+        "Aleš Hubáček",
+        "Bc. Zdeněk Jančí",
+        "Jiří Kohout, DiS.",
+        "Viktor Kohout",
+        "Ing. Zdeněk Potužák",
+        "Michaela Spannbauer",
+        "Ludmila Zavadilová",
+        "Karel Zmund",
+        "Alena Albrechtová",
+        "Mgr. Inka Koutná",
+        "Mgr. Michal Rakowski, MBA"
+      ]
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 1,
+      "voters": [
+        "Ing. Hana Zlámalová Krumniklová"
+      ]
+    },
+    "raw": "pro: (16) Ing. Martin Benešl, Mgr. Lubomír\nBroza, Mgr. Kateřina Faksa, MUDr. Dajána\nDvorská, Mgr. Eva Hrachovcová, Aleš\nHubáček, Bc. Zdeněk Jančí, Jiří Kohout, DiS.,\nViktor Kohout, Ing. Zdeněk Potužák,\nMichaela Spannbauer, Ludmila Zavadilová,\nKarel Zmund, Alena Albrechtová, Mgr. Inka\nKoutná, Mgr. Michal Rakowski, MBA proti:\n(0) zdržel se: (1) Ing. Hana Zlámalová\nKrumniklová"
+  },
+  "classification": {
+    "category": "sport",
+    "source": "model",
+    "status": "classified",
+    "model_url": "https://github.com/litovle/litovel-resolution-classifier/releases/download/v1.0.0/litovel-resolution-classifier-v1.0.0.tar.gz",
+    "model_sha256": "6ad39105467ebd487349bb9b3ef6f2ea5ffcdf360ae1ac1190d410d7ebc0d69a",
+    "text_sha256": "5de0186c6ef7c1b8bf2a94f2dcb3d871ca5ef24b702d5038130dab4f7b9a414e",
+    "prediction": {
+      "category": "sport",
+      "confidence": 0.99,
+      "second_category": "transport",
+      "second_confidence": 0.0,
+      "margin": 0.99,
+      "entropy": 0.04
+    }
+  }
+}

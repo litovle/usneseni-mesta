@@ -1,0 +1,23 @@
+{
+  "id": "UR-86-3/26",
+  "datum": "2026-12-17",
+  "organ": "Rada města Litovel",
+  "text_raw": "Rada města Litovel schvaluje návrh programu jednání.",
+  "source_format": "tabular",
+  "agenda_title": "Schválení programu jednání",
+  "voting": {
+    "for": {
+      "count": 6,
+      "voters": null
+    },
+    "against": {
+      "count": 0,
+      "voters": []
+    },
+    "abstained": {
+      "count": 0,
+      "voters": []
+    },
+    "raw": "pro: 6 proti: 0 zdržel se: 0"
+  }
+}
