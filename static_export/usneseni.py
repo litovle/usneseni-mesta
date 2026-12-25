@@ -23,6 +23,11 @@ def organ_label(code: str) -> str:
     }.get(code, code)
 
 
+def meeting_word(code: str) -> str:
+    """The council holds a "zasedání", the town board a "schůze"."""
+    return "zasedání" if code == "ZM" else "schůze"
+
+
 def resolution_count_label(count: int) -> str:
     if count == 1:
         return "1 usnesení"
@@ -111,10 +116,11 @@ def render_meeting_link(resolution: Dict) -> str:
     rid = resolution["id"]
     org, meeting, year = meeting_from_id(rid)
     url = f"/usneseni/{year}/{org}-{meeting}/"
+    source = "z tohoto zasedání" if org == "ZM" else "z této schůze"
     return f"""
 <p>
   <a href="{url}">
-    → Všechna usnesení z této schůze
+    → Všechna usnesení {source}
   </a>
 </p>
 """
@@ -357,7 +363,7 @@ def write_year_index(
         "layout: usneseni_year",
         f"title: Usnesení {year}",
         f"seo_title: Usnesení rady a zastupitelstva Litovel {year}",
-        f"description: Přehled usnesení rady a zastupitelstva města Litovel za rok {year}. Jednotlivé schůze, data jednání a odkazy na úplné znění usnesení.",
+        f"description: Přehled usnesení rady a zastupitelstva města Litovel za rok {year}. Jednotlivé schůze a zasedání, data jednání a odkazy na úplné znění usnesení.",
         f"permalink: /usneseni/{year}/",
         "---",
         "",
@@ -371,18 +377,18 @@ def write_year_index(
         org, meeting, _ = meeting_from_id(rid)
         grouped_entries.setdefault((org, meeting), []).append(entry)
 
-    lines += ["", "<h2>Schůze</h2>", '<div class="usn-year-groups">']
+    lines += ["", "<h2>Schůze a zasedání</h2>", '<div class="usn-year-groups">']
     for (org, meeting), meeting_entries in grouped_entries.items():
         meeting_date = meeting_entries[0][2]
         meeting_url = f"/usneseni/{year}/{org}-{meeting}/"
         lines += [
             '<details class="usn-year-group">',
             "<summary>",
-            f'<span class="usn-year-group-title">{html.escape(organ_label(org))} · schůze {html.escape(meeting)}</span>',
+            f'<span class="usn-year-group-title">{html.escape(organ_label(org))} · {meeting_word(org)} {html.escape(meeting)}</span>',
             f'<span class="usn-date">{html.escape(format_date(meeting_date))}</span>',
             f'<span class="usn-year-group-count">{resolution_count_label(len(meeting_entries))}</span>',
             "</summary>",
-            f'<p class="usn-more"><a href="{meeting_url}">Otevřít stránku schůze</a></p>',
+            f'<p class="usn-more"><a href="{meeting_url}">Otevřít stránku {meeting_word(org)}</a></p>',
             "<ul>",
         ]
         for rid, permalink, _ in meeting_entries:
@@ -443,16 +449,20 @@ def write_meeting_index(
     lines = [
         "---",
         "layout: usneseni_meeting",
-        f"title: {organ} – schůze {meeting} ({year})",
+        f"title: {organ} – {meeting_word(org)} {meeting} ({year})",
         "description: " + json.dumps(
-            f"{organ}, {meeting}. schůze dne {format_full_date(datum)}. "
+            f"{organ}, {meeting}. {meeting_word(org)} dne {format_full_date(datum)}. "
             f"Přehled {len(entries)} usnesení s odkazy na jejich úplné znění.", ensure_ascii=False),
         *([f'term_id: "{meta.get("term_id")}"'] if meta.get("term_id") else []),
         *([f'term_label: "{term_label}"'] if term_label else []),
+        f"meeting_organ: {org}",
+        f"meeting_number: {int(meeting)}",
+        f'meeting_date: "{datum}"',
+        f"resolution_count: {len(entries)}",
         f"permalink: /usneseni/{year}/{slug}/",
         "---",
         "",
-        f"<h1>{organ}: {meeting}. schůze</h1>",
+        f"<h1>{organ}: {meeting}. {meeting_word(org)}</h1>",
         f'<p class="usn-meta">{html.escape(" • ".join(meta_parts))}</p>',
         "",
         '<ul class="usn-results">',

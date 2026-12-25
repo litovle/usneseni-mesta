@@ -613,6 +613,11 @@ Vytváří:
 - roční indexy,
 - `sitemap-usneseni.xml` pro generované stránky usnesení.
 
+Stránky schůzí a zasedání mají ve front matter `meeting_organ`, `meeting_number`,
+`meeting_date`, `resolution_count` a volební období. Web z nich sestavuje přehled
+zasedání zastupitelstva; zasedání určuje období a číslo, protože číslování začíná
+v každém období znovu.
+
 Negeneruje hlavní stránku `/usneseni/` (ta existuje ručně). Nepřepisuje hlavní `sitemap.xml`; sitemap index má vlastnit web nebo projekt, který statický export publikuje.
 
 Detaily usnesení, archivu a RO načítají společný `/usneseni/back-link.js`, který
