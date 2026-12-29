@@ -1,0 +1,101 @@
+{
+  "id": "RO/22/2026",
+  "number": 22,
+  "year": 2026,
+  "approval_date": "2026-12-17",
+  "approved_by": "Radou města Litovel",
+  "organ": "RM",
+  "meeting": {
+    "number": 3,
+    "type": "schůzi",
+    "date": "2026-12-17"
+  },
+  "source_resolutions": [],
+  "budget_change_ids": [
+    "194/2026/RM"
+  ],
+  "sections": [
+    {
+      "type": "prijmy",
+      "label": "Změny v příjmech",
+      "rows": [
+        {
+          "budget_change_id": "194/2026/RM",
+          "raw_codes": [
+            "4216",
+            "15501",
+            "5",
+            "147",
+            "41"
+          ],
+          "amount": "5 769 958,59",
+          "amount_value": 5769958.59,
+          "description": "MŽP ČR -účel. inv. dotace pro TS Litovel - Technické služby Litovel - administrativní budova (RZ 194/2026/RM"
+        },
+        {
+          "budget_change_id": "194/2026/RM",
+          "raw_codes": [
+            "2451",
+            "41"
+          ],
+          "amount": "5 984 005,58",
+          "amount_value": 5984005.58,
+          "description": "TS Litovel - splátka NFV (RZ 194/2026/RM"
+        }
+      ]
+    },
+    {
+      "type": "vydaje",
+      "label": "Změny ve výdajích",
+      "rows": [
+        {
+          "budget_change_id": "194/2026/RM",
+          "raw_codes": [
+            "3639",
+            "5336",
+            "15501",
+            "5",
+            "147",
+            "41",
+            "3 000 000"
+          ],
+          "amount": "5 769 958,59",
+          "amount_value": 5769958.59,
+          "description": "MŽP ČR - úč. inv. dotace pro TS Litovel - projekt Technické služby Litovel - administrativní budova (RZ 194/2026/RM"
+        }
+      ]
+    },
+    {
+      "type": "financovani",
+      "label": "Změny ve financování",
+      "rows": [
+        {
+          "budget_change_id": "194/2026/RM",
+          "raw_codes": [
+            "8115"
+          ],
+          "amount": "-5 984 005,58",
+          "amount_value": -5984005.58,
+          "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 194/2026/RM"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Rozpočtová změna č. 194/2026/RM",
+      "text": "Dne 9.12.2026 obdrželo město Litovel na svůj účet od MŽP ČR účelovou investiční dotaci ve výši 5 769 958,59 Kč určenou pro TS Litovel na projekt Technické služby Litovel – administrativní budova. Je nutná úprava dle skutečnosti a přeposlání dotace příjemci. V roce 2025 poskytlo město Litovel TS Litovel návratnou finanční výpomoc ve výši 5 984 005,58 Kč na předfinancování této dotační akce, kdy po obdržení dotačních prostředků budou tyto prostředky vráceny městu."
+    }
+  ],
+  "source_pdf": "resources/rozpoctova-opatreni/rozpoctove_opatreni_c._22_2026_dne_17.12._2026.pdf",
+  "text_raw": "Město Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\nRozpočtové opatření č. 22/2026 schválené Radou města Litovel\ndne 17. prosince 2026\nRozpočtové opatření bylo schváleno na 3. schůzi Rady města Litovel dne 17. prosince 2026 na základě usnesení UR-\n87-3/26.\nZměny v příjmech:\nODPA POL UZ PJ NÁSTROJ ORJ ORG Kč Popis\nMŽP ČR -účel. inv. dotace pro TS\nLitovel - Technické služby Litovel -\n4216 15501 5 147 41 5 769 958,59\nadministrativní budova (RZ\n194/2026/RM)\nTS Litovel - splátka NFV (RZ\n2451 41 5 984 005,58\n194/2026/RM)\nZměny ve výdajích:\nODPA POL UZ PJ NÁSTROJ ORJ ORG Kč Popis\nMŽP ČR - úč. inv. dotace pro TS\nLitovel - projekt Technické služby\n3639 5336 15501 5 147 41 3 000 000 5 769 958,59\nLitovel - administrativní budova (RZ\n194/2026/RM)\nZměny ve financování:\nODPA POL UZ PJ NÁSTROJ ORJ ORG Kč Popis\nzměna stavu krátkodobých prostředků\n8115 -5 984 005,58 na bankovních účtech ... (RZ\n194/2026/RM)\nRozpočtová změna č. 194/2026/RM\nDne 9.12.2026 obdrželo město Litovel na svůj účet od MŽP ČR účelovou investiční dotaci ve výši 5 769 958,59 Kč\nurčenou pro TS Litovel na projekt Technické služby Litovel – administrativní budova. Je nutná úprava dle skutečnosti\na přeposlání dotace příjemci. V roce 2025 poskytlo město Litovel TS Litovel návratnou finanční výpomoc ve výši 5 984\n005,58 Kč na předfinancování této dotační akce, kdy po obdržení dotačních prostředků budou tyto prostředky vráceny\nměstu.\nVe Zveřejněném rozpočtovém opatření mohou být napraveny administrativní pochybení zjištěná při pořizování do\nIS GINIS, tyto případné provedené nápravy nemají vliv na původní charakter a finanční objem záměrů přijatých\nschvalujícím orgánem.\nDo listinné podoby je možno nahlédnout v kanceláři vedoucího finančního odboru Městského úřadu v Litovli.\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\nZpracovala: Ing. Veronika Haplová\nreferentka finančního odboru\nSchválil: Ing. Jaromír Kolář\nvedoucí finančního odboru\nV Litovli 29.12.2026\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100",
+  "resolution_links": [
+    {
+      "resolution_id": "UR-87-3/26",
+      "relation": "mentions_budget_change",
+      "budget_change_ids": [
+        "194/2026/RM"
+      ]
+    }
+  ]
+}

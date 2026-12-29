@@ -112017,7 +112017,125 @@
     "term_id": "2026-2030",
     "term_label": "Volební období 2026-2030",
     "references_in": [],
-    "budget_change_links": [],
+    "budget_change_links": [
+      {
+        "budget_change_id": "100/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "Úprava příjmů dle skutečnosti",
+        "affected_place": "Úprava příjmů dle skutečnosti",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "prijmy"
+        ],
+        "row_count": 124
+      },
+      {
+        "budget_change_id": "101/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "přijaté pojistné plnění - povodně",
+        "affected_place": "povodně",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "prijmy"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "102/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "Spolek TJ Vodní sporty Litovel - dotace na org. zajištění sportovní soutěže BOBR CUP",
+        "affected_place": "Spolek TJ Vodní sporty Litovel",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "103/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "ZŠ Jungmannova - neinvestiční příspěvek",
+        "affected_place": "ZŠ Jungmannova / neinvestiční příspěvek",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "104/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "ZŠ a MŠ Nasobůrky - neinvestiční příspěvek na provoz",
+        "affected_place": "ZŠ a MŠ Nasobůrky / neinvestiční příspěvek na provoz",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "105/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "TJ Tatran Litovel - dotace na údržbu sportovního areálu kopané",
+        "affected_place": "TJ Tatran Litovel / údržbu sportovního areálu kopané",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "106/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "MŽP ČR - účelová neinv. dotace - Instalace fotovoltaické elektrárny na ČOV Litovel",
+        "affected_place": "Instalace fotovoltaické elektrárny na ČOV Litovel",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "prijmy",
+          "vydaje"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "107/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "Rozpočtová změna týkající se akcí, které nebyly v roce 2026 realizovány",
+        "affected_place": "Rozpočtová změna týkající se akcí, které nebyly v roce 2026 realizovány",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 5
+      },
+      {
+        "budget_change_id": "108/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "Dne 26.11.2026 požádal vedoucí OŽP rozpočtovou změnu",
+        "affected_place": "",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 11
+      }
+    ],
     "budget_opatreni_approved": []
   },
   {
@@ -113584,7 +113702,22 @@
     "term_id": "2026-2030",
     "term_label": "Volební období 2026-2030",
     "references_in": [],
-    "budget_change_links": [],
+    "budget_change_links": [
+      {
+        "budget_change_id": "194/2026/RM",
+        "opatreni_id": "RO/22/2026",
+        "plain_title": "Dne 9.12.2026 obdrželo město Litovel na svůj účet od MŽP ČR účelovou investiční dotaci ve výši 5 769 958,59 Kč určenou pro TS Litovel na projekt Technické služby Litovel – administrativní budova",
+        "affected_place": "",
+        "source": "text",
+        "match": "direct",
+        "section_types": [
+          "financovani",
+          "prijmy",
+          "vydaje"
+        ],
+        "row_count": 4
+      }
+    ],
     "budget_opatreni_approved": []
   },
   {
@@ -115069,8 +115202,156 @@
     "term_id": "2026-2030",
     "term_label": "Volební období 2026-2030",
     "references_in": [],
-    "budget_change_links": [],
-    "budget_opatreni_approved": []
+    "budget_change_links": [
+      {
+        "budget_change_id": "100/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "Úprava příjmů dle skutečnosti",
+        "affected_place": "Úprava příjmů dle skutečnosti",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "prijmy"
+        ],
+        "row_count": 124
+      },
+      {
+        "budget_change_id": "101/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "přijaté pojistné plnění - povodně",
+        "affected_place": "povodně",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "prijmy"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "102/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "Spolek TJ Vodní sporty Litovel - dotace na org. zajištění sportovní soutěže BOBR CUP",
+        "affected_place": "Spolek TJ Vodní sporty Litovel",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "103/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "ZŠ Jungmannova - neinvestiční příspěvek",
+        "affected_place": "ZŠ Jungmannova / neinvestiční příspěvek",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "104/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "ZŠ a MŠ Nasobůrky - neinvestiční příspěvek na provoz",
+        "affected_place": "ZŠ a MŠ Nasobůrky / neinvestiční příspěvek na provoz",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "105/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "TJ Tatran Litovel - dotace na údržbu sportovního areálu kopané",
+        "affected_place": "TJ Tatran Litovel / údržbu sportovního areálu kopané",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "106/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "MŽP ČR - účelová neinv. dotace - Instalace fotovoltaické elektrárny na ČOV Litovel",
+        "affected_place": "Instalace fotovoltaické elektrárny na ČOV Litovel",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "prijmy",
+          "vydaje"
+        ],
+        "row_count": 2
+      },
+      {
+        "budget_change_id": "107/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "Rozpočtová změna týkající se akcí, které nebyly v roce 2026 realizovány",
+        "affected_place": "Rozpočtová změna týkající se akcí, které nebyly v roce 2026 realizovány",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 5
+      },
+      {
+        "budget_change_id": "108/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "Dne 26.11.2026 požádal vedoucí OŽP rozpočtovou změnu",
+        "affected_place": "",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 11
+      },
+      {
+        "budget_change_id": "109/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "platy zam-ců v pracovním poměru",
+        "affected_place": "platy zam-ců v pracovním poměru",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "vydaje"
+        ],
+        "row_count": 13
+      },
+      {
+        "budget_change_id": "110/2026/ZM",
+        "opatreni_id": "RO/21/2026",
+        "plain_title": "Litovel - chodník Olomoucká - předfinancování dotačních výdajů",
+        "affected_place": "Litovel / chodník Olomoucká",
+        "source": "text",
+        "match": "range",
+        "section_types": [
+          "financovani",
+          "vydaje"
+        ],
+        "row_count": 2
+      }
+    ],
+    "budget_opatreni_approved": [
+      {
+        "opatreni_id": "RO/21/2026",
+        "source": "ro_header"
+      }
+    ]
   },
   {
     "id": "UZ-25-2/26",

@@ -1,9 +1,9 @@
 {
   "total_resolutions": 3121,
-  "total_opatreni": 115,
-  "budget_change_ids": 1362,
-  "approval_links": 125,
-  "budget_change_links": 1134,
+  "total_opatreni": 117,
+  "budget_change_ids": 1374,
+  "approval_links": 126,
+  "budget_change_links": 1155,
   "corrected_source_resolutions": [
     {
       "raw": "RM/2139/69/2016",
@@ -34,6 +34,6 @@
       "resolution_id": "ZM/17/34/2022"
     }
   ],
-  "resolutions_with_budget_change_links": 125,
-  "opatreni_with_resolution_links": 95
+  "resolutions_with_budget_change_links": 128,
+  "opatreni_with_resolution_links": 97
 }

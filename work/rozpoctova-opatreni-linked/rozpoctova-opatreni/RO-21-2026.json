@@ -1,0 +1,1881 @@
+{
+  "id": "RO/21/2026",
+  "number": 21,
+  "year": 2026,
+  "approval_date": "2026-12-10",
+  "approved_by": "Zastupitelstvem města Litovel",
+  "organ": "ZM",
+  "meeting": {
+    "number": 2,
+    "type": "zasedání",
+    "date": "2026-12-10"
+  },
+  "source_resolutions": [
+    "UZ-24-2/26"
+  ],
+  "budget_change_ids": [
+    "100/2026/ZM",
+    "101/2026/ZM",
+    "102/2026/ZM",
+    "103/2026/ZM",
+    "104/2026/ZM",
+    "105/2026/ZM",
+    "106/2026/ZM",
+    "107/2026/ZM",
+    "108/2026/ZM",
+    "109/2026/ZM",
+    "110/2026/ZM"
+  ],
+  "sections": [
+    {
+      "type": "prijmy",
+      "label": "Změny v příjmech",
+      "rows": [
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1113"
+          ],
+          "amount": "517 914,37",
+          "amount_value": 517914.37,
+          "description": "příjem z daně z příjmů FO vybírané srážkou .... (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1334"
+          ],
+          "amount": "328 275,00",
+          "amount_value": 328275.0,
+          "description": "příjem z odvodů za odnětí půdy ze ZPF (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1343"
+          ],
+          "amount": "167 469,10",
+          "amount_value": 167469.1,
+          "description": "příjem z poplatku za užívání veřejného prostranství (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1345"
+          ],
+          "amount": "194 654,08",
+          "amount_value": 194654.08,
+          "description": "příjem z popl. za obecní systém odpad. hosp. a příjem z popl. za odkládání kom. odpadu …. (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1353"
+          ],
+          "amount": "42 700,00",
+          "amount_value": 42700.0,
+          "description": "příjem za zkoušku z odborné způsobilosti od žadatelů o řidičské oprávnění (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1356"
+          ],
+          "amount": "129 020,87",
+          "amount_value": 129020.87,
+          "description": "příjem z úhrad za dobývání nerostů a popl. Za geolog. Práce (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "25"
+          ],
+          "amount": "1 200,00",
+          "amount_value": 1200.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "102"
+          ],
+          "amount": "4 000,00",
+          "amount_value": 4000.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "109"
+          ],
+          "amount": "150,00",
+          "amount_value": 150.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "110"
+          ],
+          "amount": "4 000,00",
+          "amount_value": 4000.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "111"
+          ],
+          "amount": "2 100,00",
+          "amount_value": 2100.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "113"
+          ],
+          "amount": "60,00",
+          "amount_value": 60.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "114"
+          ],
+          "amount": "1 150,00",
+          "amount_value": 1150.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "116"
+          ],
+          "amount": "2 740,00",
+          "amount_value": 2740.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "117"
+          ],
+          "amount": "180,00",
+          "amount_value": 180.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "119"
+          ],
+          "amount": "9 000,00",
+          "amount_value": 9000.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "235"
+          ],
+          "amount": "1 200,00",
+          "amount_value": 1200.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "252"
+          ],
+          "amount": "13 400,00",
+          "amount_value": 13400.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "253"
+          ],
+          "amount": "1 300,00",
+          "amount_value": 1300.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "255"
+          ],
+          "amount": "4 500,00",
+          "amount_value": 4500.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "256"
+          ],
+          "amount": "500,00",
+          "amount_value": 500.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "257"
+          ],
+          "amount": "7 900,00",
+          "amount_value": 7900.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "258"
+          ],
+          "amount": "6 700,00",
+          "amount_value": 6700.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "261"
+          ],
+          "amount": "200,00",
+          "amount_value": 200.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "262"
+          ],
+          "amount": "150,00",
+          "amount_value": 150.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "263"
+          ],
+          "amount": "3 900,00",
+          "amount_value": 3900.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "265"
+          ],
+          "amount": "400,00",
+          "amount_value": 400.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "266"
+          ],
+          "amount": "100,00",
+          "amount_value": 100.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "267"
+          ],
+          "amount": "100,00",
+          "amount_value": 100.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "268"
+          ],
+          "amount": "1 700,00",
+          "amount_value": 1700.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "270"
+          ],
+          "amount": "500,00",
+          "amount_value": 500.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "272"
+          ],
+          "amount": "2 000,00",
+          "amount_value": 2000.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "273"
+          ],
+          "amount": "5 000,00",
+          "amount_value": 5000.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "276"
+          ],
+          "amount": "1 000,00",
+          "amount_value": 1000.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "278"
+          ],
+          "amount": "6 500,00",
+          "amount_value": 6500.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "281"
+          ],
+          "amount": "6 400,00",
+          "amount_value": 6400.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "490"
+          ],
+          "amount": "300,00",
+          "amount_value": 300.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "512"
+          ],
+          "amount": "600,00",
+          "amount_value": 600.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "602"
+          ],
+          "amount": "377 905,00",
+          "amount_value": 377905.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "603"
+          ],
+          "amount": "68 340,00",
+          "amount_value": 68340.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "705"
+          ],
+          "amount": "62 200,00",
+          "amount_value": 62200.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "706"
+          ],
+          "amount": "10 150,00",
+          "amount_value": 10150.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "719"
+          ],
+          "amount": "8 800,00",
+          "amount_value": 8800.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "734"
+          ],
+          "amount": "200,00",
+          "amount_value": 200.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "1 101"
+          ],
+          "amount": "473 550,00",
+          "amount_value": 473550.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "3 511"
+          ],
+          "amount": "53 000,00",
+          "amount_value": 53000.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1386"
+          ],
+          "amount": "422 161,45",
+          "amount_value": 422161.45,
+          "description": "příjem z daně z hazardních her s výjimkou tech. her neprovozovaných protř. internetu (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1387"
+          ],
+          "amount": "518 815,96",
+          "amount_value": 518815.96,
+          "description": "příjem z daně z technických her neprovozovaných prostř. internetu (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3314",
+            "2111"
+          ],
+          "amount": "13 755,00",
+          "amount_value": 13755.0,
+          "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - Městská knihovna (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3314",
+            "2111",
+            "1 402"
+          ],
+          "amount": "6 980,00",
+          "amount_value": 6980.0,
+          "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - Městská knihovna (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3315",
+            "2111"
+          ],
+          "amount": "19 420,00",
+          "amount_value": 19420.0,
+          "description": "Muzeum Litovel - příjmy ze vstupného (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3349",
+            "2111",
+            "245"
+          ],
+          "amount": "11 139,00",
+          "amount_value": 11139.0,
+          "description": "Litovelské noviny - předplatné (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3349",
+            "2111",
+            "246"
+          ],
+          "amount": "44 347,20",
+          "amount_value": 44347.2,
+          "description": "Litovelské noviny - inzerce (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3412",
+            "2111",
+            "334"
+          ],
+          "amount": "541 787,04",
+          "amount_value": 541787.04,
+          "description": "Koupaliště - vstupné (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3632",
+            "2111"
+          ],
+          "amount": "45 064,64",
+          "amount_value": 45064.64,
+          "description": "hřbitovní poplatky (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3639",
+            "2111"
+          ],
+          "amount": "8 194,34",
+          "amount_value": 8194.34,
+          "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3722",
+            "2111"
+          ],
+          "amount": "93 802,14",
+          "amount_value": 93802.14,
+          "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - svoz kom. Odp. (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6171",
+            "2111"
+          ],
+          "amount": "13 530,00",
+          "amount_value": 13530.0,
+          "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - hlášení MR, pronájem vitrín aj. (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6171",
+            "2111",
+            "314"
+          ],
+          "amount": "830,00",
+          "amount_value": 830.0,
+          "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - hlášení MR, pronájem vitrín aj. (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6171",
+            "2111",
+            "316"
+          ],
+          "amount": "1 000,00",
+          "amount_value": 1000.0,
+          "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - hlášení MR, pronájem vitrín aj. (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3315",
+            "2112"
+          ],
+          "amount": "7 827,00",
+          "amount_value": 7827.0,
+          "description": "Muzeum - příjmy z prodeje zboží (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3639",
+            "2119"
+          ],
+          "amount": "21 539,21",
+          "amount_value": 21539.21,
+          "description": "ostatní příjmy z vlastní činnosti - věcná břemena (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3639",
+            "2131",
+            "383"
+          ],
+          "amount": "6 485,60",
+          "amount_value": 6485.6,
+          "description": "příjmy z pronájmu nebo pachtu pozemků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6310",
+            "2141"
+          ],
+          "amount": "1 111 111,00",
+          "amount_value": 1111111.0,
+          "description": "příjmy z úroků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "2169",
+            "2211",
+            "1 103"
+          ],
+          "amount": "20 000,00",
+          "amount_value": 20000.0,
+          "description": "příjem sankčních plateb přijatých od státu, obcí a krajů (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "2219",
+            "2212"
+          ],
+          "amount": "770 360,00",
+          "amount_value": 770360.0,
+          "description": "příjem sankčních plateb přijatých od jiných osob ostatní zál. poz. kom. (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3769",
+            "2212",
+            "708"
+          ],
+          "amount": "7 500,00",
+          "amount_value": 7500.0,
+          "description": "příjem sankčních plateb přijatých od jiných osob - ČIŽP (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3769",
+            "2212",
+            "784"
+          ],
+          "amount": "1 000,00",
+          "amount_value": 1000.0,
+          "description": "příjem sankčních plateb přijatých od jiných osob - pokuty ŽP (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "5512",
+            "2212",
+            "799"
+          ],
+          "amount": "575 000,00",
+          "amount_value": 575000.0,
+          "description": "příjem sankčních plateb přijatých od jiných osob - požár. ochr. - dobr. část(RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1031",
+            "2324"
+          ],
+          "amount": "360 712,00",
+          "amount_value": 360712.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - pěstební činnosti - AOPK (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "2229",
+            "2324"
+          ],
+          "amount": "3 144,96",
+          "amount_value": 3144.96,
+          "description": "přijaté neinvestiční příspěvky a náhrady - pěstební činnosti - ostatní zál. V sil. Dopr.(RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "2333",
+            "2324"
+          ],
+          "amount": "137 466,00",
+          "amount_value": 137466.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - pěstební činnosti - Radniční Morava (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "2369",
+            "2324"
+          ],
+          "amount": "2 500,00",
+          "amount_value": 2500.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - ostat. správa ve vod. hosp.(RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3314",
+            "2324"
+          ],
+          "amount": "4 025,14",
+          "amount_value": 4025.14,
+          "description": "přijaté neinvestiční příspěvky a náhrady - Městská knihovna (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3314",
+            "2324",
+            "302"
+          ],
+          "amount": "1 407,39",
+          "amount_value": 1407.39,
+          "description": "přijaté neinvestiční příspěvky a náhrady - Městská knihovna (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3314",
+            "2324",
+            "303"
+          ],
+          "amount": "5 773,60",
+          "amount_value": 5773.6,
+          "description": "přijaté neinvestiční příspěvky a náhrady - Městská knihovna (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3314",
+            "2324",
+            "305"
+          ],
+          "amount": "1 129,41",
+          "amount_value": 1129.41,
+          "description": "přijaté neinvestiční příspěvky a náhrady - Městská knihovna (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3315",
+            "2324"
+          ],
+          "amount": "14 609,42",
+          "amount_value": 14609.42,
+          "description": "přijaté neinvestiční příspěvky a náhrady - Muzeum(RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3315",
+            "2324",
+            "18 000 000"
+          ],
+          "amount": "1 500,00",
+          "amount_value": 1500.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - Muzeum (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3326",
+            "2324",
+            "301",
+            "3 000 000"
+          ],
+          "amount": "7 843,69",
+          "amount_value": 7843.69,
+          "description": "přijaté neinvestiční příspěvky a náhrady - kapličky (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3326",
+            "2324",
+            "311"
+          ],
+          "amount": "105,09",
+          "amount_value": 105.09,
+          "description": "přijaté neinvestiční příspěvky a náhrady - kapličky (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3349",
+            "2324"
+          ],
+          "amount": "480,00",
+          "amount_value": 480.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - ostatní zál. sděl. prostř.(RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3392",
+            "2324",
+            "44"
+          ],
+          "amount": "2 280,00",
+          "amount_value": 2280.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - Městský klub (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3392",
+            "2324",
+            "301",
+            "3 000 000"
+          ],
+          "amount": "29 723,94",
+          "amount_value": 29723.94,
+          "description": "přijaté neinvestiční příspěvky a náhrady - zájmová činnost v kultuře (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3392",
+            "2324",
+            "309"
+          ],
+          "amount": "2 774,30",
+          "amount_value": 2774.3,
+          "description": "přijaté neinvestiční příspěvky a náhrady - zájmová činnost v kultuře (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3392",
+            "2324",
+            "310"
+          ],
+          "amount": "11 682,89",
+          "amount_value": 11682.89,
+          "description": "přijaté neinvestiční příspěvky a náhrady - zájmová činnost v kultuře (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3392",
+            "2324",
+            "311"
+          ],
+          "amount": "12 494,24",
+          "amount_value": 12494.24,
+          "description": "přijaté neinvestiční příspěvky a náhrady - zájmová činnost v kultuře (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3412",
+            "2324",
+            "3 000 334"
+          ],
+          "amount": "39 942,66",
+          "amount_value": 39942.66,
+          "description": "přijaté neinvestiční příspěvky a náhrady - koupaliště (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3412",
+            "2324"
+          ],
+          "amount": "510,00",
+          "amount_value": 510.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - sportovní zařízení ve vlastnictví obce (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3412",
+            "2324",
+            "302"
+          ],
+          "amount": "7 479,28",
+          "amount_value": 7479.28,
+          "description": "přijaté neinvestiční příspěvky a náhrady - sportovní zařízení ve vlastnictví obce (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3412",
+            "2324",
+            "303"
+          ],
+          "amount": "619,95",
+          "amount_value": 619.95,
+          "description": "přijaté neinvestiční příspěvky a náhrady - sportovní zařízení ve vlastnictví obce (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3612",
+            "2324"
+          ],
+          "amount": "1 770,00",
+          "amount_value": 1770.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - bytové hospodářství (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3612",
+            "2324",
+            "12 000 000"
+          ],
+          "amount": "448,00",
+          "amount_value": 448.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - bytové hospodářství (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3613",
+            "2324"
+          ],
+          "amount": "1 960,00",
+          "amount_value": 1960.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - nebytové hospodářství (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3631",
+            "2324",
+            "3 000 000"
+          ],
+          "amount": "71 591,24",
+          "amount_value": 71591.24,
+          "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3631",
+            "2324",
+            "301"
+          ],
+          "amount": "608,49",
+          "amount_value": 608.49,
+          "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3631",
+            "2324",
+            "302"
+          ],
+          "amount": "455,50",
+          "amount_value": 455.5,
+          "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3631",
+            "2324",
+            "305"
+          ],
+          "amount": "460,84",
+          "amount_value": 460.84,
+          "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3631",
+            "2324",
+            "306"
+          ],
+          "amount": "769,70",
+          "amount_value": 769.7,
+          "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3631",
+            "2324",
+            "311"
+          ],
+          "amount": "336,48",
+          "amount_value": 336.48,
+          "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3632",
+            "2324",
+            "560"
+          ],
+          "amount": "26 907,00",
+          "amount_value": 26907.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - pohřebné(RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3632",
+            "2324",
+            "302"
+          ],
+          "amount": "340,50",
+          "amount_value": 340.5,
+          "description": "přijaté neinvestiční příspěvky a náhrady - pohřebnictví (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3639",
+            "2324"
+          ],
+          "amount": "314 668,36",
+          "amount_value": 314668.36,
+          "description": "přijaté neinvestiční příspěvky a náhrady - kom. sl. a úz. rozvoj (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3722",
+            "2324"
+          ],
+          "amount": "103 038,40",
+          "amount_value": 103038.4,
+          "description": "přijaté neinvestiční příspěvky a náhrady - svoz kom. Odp. (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3725",
+            "2324"
+          ],
+          "amount": "404 061,67",
+          "amount_value": 404061.67,
+          "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "5311",
+            "2324"
+          ],
+          "amount": "4 200,00",
+          "amount_value": 4200.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - bezpečnost a veřejný pořádek (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "5511",
+            "2324"
+          ],
+          "amount": "883,61",
+          "amount_value": 883.61,
+          "description": "přijaté neinvestiční příspěvky a náhrady - požární ochrana - prof. část (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "5511",
+            "2324",
+            "15 000 000"
+          ],
+          "amount": "9 326,65",
+          "amount_value": 9326.65,
+          "description": "přijaté neinvestiční příspěvky a náhrady - požární ochrana - prof. část (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "5512",
+            "2324",
+            "309"
+          ],
+          "amount": "3 298,96",
+          "amount_value": 3298.96,
+          "description": "přijaté neinvestiční příspěvky a náhrady - požární ochrana - dobr. část (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "5512",
+            "2324",
+            "311"
+          ],
+          "amount": "1 595,61",
+          "amount_value": 1595.61,
+          "description": "přijaté neinvestiční příspěvky a náhrady - požární ochrana - dobr. část (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6112",
+            "2324"
+          ],
+          "amount": "900,00",
+          "amount_value": 900.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6171",
+            "2324"
+          ],
+          "amount": "46 289,73",
+          "amount_value": 46289.73,
+          "description": "přijaté neinvestiční příspěvky a náhrady - činnost místní správy (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6171",
+            "2324",
+            "1 000 000"
+          ],
+          "amount": "55 002,48",
+          "amount_value": 55002.48,
+          "description": "přijaté neinvestiční příspěvky a náhrady - činnost místní správy (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6409",
+            "2324"
+          ],
+          "amount": "4 329,67",
+          "amount_value": 4329.67,
+          "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6409",
+            "2324",
+            "490"
+          ],
+          "amount": "7 000,00",
+          "amount_value": 7000.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6409",
+            "2324",
+            "803"
+          ],
+          "amount": "2 500,00",
+          "amount_value": 2500.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6409",
+            "2324",
+            "4 900 440"
+          ],
+          "amount": "300,00",
+          "amount_value": 300.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "6409",
+            "2329"
+          ],
+          "amount": "3 417,00",
+          "amount_value": 3417.0,
+          "description": "ostatní nedaňové příjmy (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3639",
+            "3111"
+          ],
+          "amount": "539 700,00",
+          "amount_value": 539700.0,
+          "description": "příjem z prodeje pozemků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "101/2026/ZM",
+          "raw_codes": [
+            "6320",
+            "2322",
+            "888"
+          ],
+          "amount": "1 718 151,00",
+          "amount_value": 1718151.0,
+          "description": "přijaté pojistné plnění - povodně (RZ 101/2026/ZM"
+        },
+        {
+          "budget_change_id": "106/2026/ZM",
+          "raw_codes": [
+            "4216",
+            "15501",
+            "5",
+            "148",
+            "3 003 660"
+          ],
+          "amount": "-3 344 988,76",
+          "amount_value": -3344988.76,
+          "description": "MŽP ČR - účelová neinv. dotace - Instalace fotovoltaické elektrárny na ČOV Litovel (RZ 106/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "1361",
+            "801"
+          ],
+          "amount": "47 142,00",
+          "amount_value": 47142.0,
+          "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [],
+          "amount": "111,00",
+          "amount_value": 111.0,
+          "description": "příjem sankčních plateb přijatých od státu, 2169 2211 1 103 20 000,00 obcí a krajů (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3392",
+            "232"
+          ],
+          "amount": "4 306 148,48",
+          "amount_value": 4306148.48,
+          "description": "přijaté neinvestiční příspěvky a náhrady - zájmová činnost v kultuře (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "3639",
+            "2324",
+            "3",
+            "000",
+            "000"
+          ],
+          "amount": "1 650,00",
+          "amount_value": 1650.0,
+          "description": "přijaté neinvestiční příspěvky a náhrady - kom. sl. a úz. rozvoj (RZ 100/2026/ZM"
+        }
+      ]
+    },
+    {
+      "type": "vydaje",
+      "label": "Změny ve výdajích",
+      "rows": [
+        {
+          "budget_change_id": "103/2026/ZM",
+          "raw_codes": [
+            "3113",
+            "5331",
+            "46",
+            "4 000 000"
+          ],
+          "amount": "124 800,00",
+          "amount_value": 124800.0,
+          "description": "ZŠ Jungmannova - neinvestiční příspěvek (RZ 103/2026/ZM"
+        },
+        {
+          "budget_change_id": "104/2026/ZM",
+          "raw_codes": [
+            "3113",
+            "5331",
+            "47",
+            "4 000 000"
+          ],
+          "amount": "100 000,00",
+          "amount_value": 100000.0,
+          "description": "ZŠ a MŠ Nasobůrky - neinvestiční příspěvek na provoz (RZ 104/2026/ZM"
+        },
+        {
+          "budget_change_id": "105/2026/ZM",
+          "raw_codes": [
+            "3419",
+            "5222",
+            "4 000 423"
+          ],
+          "amount": "200 000,00",
+          "amount_value": 200000.0,
+          "description": "TJ Tatran Litovel - dotace na údržbu sportovního areálu kopané (RZ 105/2026/ZM"
+        },
+        {
+          "budget_change_id": "106/2026/ZM",
+          "raw_codes": [
+            "2321",
+            "6121",
+            "15501",
+            "5",
+            "148",
+            "3 003 660"
+          ],
+          "amount": "-3 344 988,76",
+          "amount_value": -3344988.76,
+          "description": "MŽP ČR - účel. inv. dotace - Instalace fotovoltaické elektrárny na ČOV Litovel - čerpání (RZ 106/2026/ZM"
+        },
+        {
+          "budget_change_id": "107/2026/ZM",
+          "raw_codes": [
+            "2212",
+            "6121",
+            "3 003 457"
+          ],
+          "amount": "-3 500 000,00",
+          "amount_value": -3500000.0,
+          "description": "Litovel - rekonstrukce ul. Havlíčkova a Boskovicova (RZ 107/2026/ZM"
+        },
+        {
+          "budget_change_id": "107/2026/ZM",
+          "raw_codes": [
+            "2321",
+            "6121",
+            "3 003 664"
+          ],
+          "amount": "-7 650 000,00",
+          "amount_value": -7650000.0,
+          "description": "ČOV Litovel - míchače kalů (RZ 107/2026/ZM"
+        },
+        {
+          "budget_change_id": "107/2026/ZM",
+          "raw_codes": [
+            "3639",
+            "6130",
+            "3 003 454"
+          ],
+          "amount": "-4 744 004,00",
+          "amount_value": -4744004.0,
+          "description": "výkupy pozemků - Pavlínka (RZ 107/2026/ZM"
+        },
+        {
+          "budget_change_id": "107/2026/ZM",
+          "raw_codes": [
+            "3639",
+            "6121",
+            "3 003 666"
+          ],
+          "amount": "-640 388,00",
+          "amount_value": -640388.0,
+          "description": "Litovel - úprava prostoru pře autobus. nádražím (RZ 107/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "1014",
+            "5169",
+            "7 000 000"
+          ],
+          "amount": "-52 179,00",
+          "amount_value": -52179.0,
+          "description": "celoplošná deratizace (RZ 108/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "1039",
+            "5139",
+            "7 000 000"
+          ],
+          "amount": "-17 061,00",
+          "amount_value": -17061.0,
+          "description": "náklady na lesní hosp. a myslivost (RZ 108/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "1039",
+            "5169",
+            "7 000 000"
+          ],
+          "amount": "-23 000,00",
+          "amount_value": -23000.0,
+          "description": "náklady na lesní hosp. a myslivost (RZ 108/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "3733",
+            "5169",
+            "7 000 000"
+          ],
+          "amount": "-150 000,00",
+          "amount_value": -150000.0,
+          "description": "rozbory (RZ 108/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "3745",
+            "5169",
+            "7 000 000"
+          ],
+          "amount": "-300 000,00",
+          "amount_value": -300000.0,
+          "description": "odborné ošetření a výsadba dřevin, .... (RZ 108/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "1037",
+            "5169",
+            "7 000 781"
+          ],
+          "amount": "-58 887,00",
+          "amount_value": -58887.0,
+          "description": "solární sušárna kalů - kompenzační opatření - založení remízku Šargoun (RZ 108/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "3745",
+            "5169",
+            "7 000 783"
+          ],
+          "amount": "-40 113,00",
+          "amount_value": -40113.0,
+          "description": "revitalizace Novozámecké aleje - údržba dle SoD (RZ 108/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "1014",
+            "5169",
+            "7 000 791"
+          ],
+          "amount": "-75 000,00",
+          "amount_value": -75000.0,
+          "description": "náhradní péče o odebraná zvířata (RZ 108/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "3722",
+            "5169",
+            "7 000 000"
+          ],
+          "amount": "716 240,00",
+          "amount_value": 716240.0,
+          "description": "svoz kom. odpadu (RZ 108/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "3722",
+            "5169",
+            "7 000 000"
+          ],
+          "amount": "300 000,00",
+          "amount_value": 300000.0,
+          "description": "svoz kom. odpadu (RZ 108/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "6171",
+            "5011",
+            "1 000 000"
+          ],
+          "amount": "-1 040 000,00",
+          "amount_value": -1040000.0,
+          "description": "platy zam-ců v pracovním poměru (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "6171",
+            "5031",
+            "1 000 000"
+          ],
+          "amount": "-220 000,00",
+          "amount_value": -220000.0,
+          "description": "povinné pojistné na soc. zabezp. a příspěv. na stát. pol. zam. (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "6171",
+            "5032",
+            "1 000 000"
+          ],
+          "amount": "-81 000,00",
+          "amount_value": -81000.0,
+          "description": "povinné pojistné na veřejné zdr. poj. (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "3349",
+            "5011",
+            "1 000 000"
+          ],
+          "amount": "110 000,00",
+          "amount_value": 110000.0,
+          "description": "platy zam-ců v pracovním poměru (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "3349",
+            "5031",
+            "1 000 000"
+          ],
+          "amount": "27 000,00",
+          "amount_value": 27000.0,
+          "description": "povinné pojistné na soc. zabezp. a příspěv. na stát. pol. zam. (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "3349",
+            "5032",
+            "1 000 000"
+          ],
+          "amount": "10 000,00",
+          "amount_value": 10000.0,
+          "description": "povinné pojistné na veřejné zdr. poj. (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "3612",
+            "5011",
+            "1 000 000"
+          ],
+          "amount": "130 000,00",
+          "amount_value": 130000.0,
+          "description": "platy zam-ců v pracovním poměru (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "3612",
+            "5031",
+            "1 000 000"
+          ],
+          "amount": "32 000,00",
+          "amount_value": 32000.0,
+          "description": "povinné pojistné na sociální zabezpečení a příspěvek na státní pol. zam. (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "3612",
+            "5032",
+            "1 000 000"
+          ],
+          "amount": "12 000,00",
+          "amount_value": 12000.0,
+          "description": "povinné pojistné na veřejné zdr. poj. (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "5311",
+            "5011",
+            "1 000 000"
+          ],
+          "amount": "650 000,00",
+          "amount_value": 650000.0,
+          "description": "platy zam-ců v pracovním poměru (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "5311",
+            "5031",
+            "1 000 000"
+          ],
+          "amount": "161 000,00",
+          "amount_value": 161000.0,
+          "description": "povinné pojistné na soc. zabezp. a příspěv. na stát. pol. zam. (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "5311",
+            "5032",
+            "1 000 000"
+          ],
+          "amount": "59 000,00",
+          "amount_value": 59000.0,
+          "description": "povinné pojistné na veřejné zdr. poj. (RZ 109/2026/ZM"
+        },
+        {
+          "budget_change_id": "110/2026/ZM",
+          "raw_codes": [
+            "2212",
+            "6121",
+            "17519",
+            "5",
+            "149",
+            "3 003 581"
+          ],
+          "amount": "2 962 002,50",
+          "amount_value": 2962002.5,
+          "description": "Litovel - chodník Olomoucká - předfinancování dotačních výdajů (RZ 110/2026/ZM"
+        },
+        {
+          "budget_change_id": "102/2026/ZM",
+          "raw_codes": [
+            "3419",
+            "5222",
+            "4",
+            "000",
+            "000"
+          ],
+          "amount": "-100 000,00",
+          "amount_value": -100000.0,
+          "description": "Spolek TJ Vodní sporty Litovel - dotace na org. zajištění sportovní soutěže BOBR CUP (RZ 102/2026/ZM"
+        },
+        {
+          "budget_change_id": "109/2026/ZM",
+          "raw_codes": [
+            "3314",
+            "5011",
+            "1",
+            "000",
+            "000"
+          ],
+          "amount": "150 000,00",
+          "amount_value": 150000.0,
+          "description": "platy zam-ců v pracovním poměru (RZ 109/2026/ZM"
+        }
+      ]
+    },
+    {
+      "type": "financovani",
+      "label": "Změny ve financování",
+      "rows": [
+        {
+          "budget_change_id": "100/2026/ZM",
+          "raw_codes": [
+            "8115"
+          ],
+          "amount": "-9 097 562,33",
+          "amount_value": -9097562.33,
+          "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 100/2026/ZM"
+        },
+        {
+          "budget_change_id": "101/2026/ZM",
+          "raw_codes": [
+            "8115"
+          ],
+          "amount": "-1 718 151,00",
+          "amount_value": -1718151.0,
+          "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 101/2026/ZM"
+        },
+        {
+          "budget_change_id": "102/2026/ZM",
+          "raw_codes": [
+            "8115"
+          ],
+          "amount": "-100 000,00",
+          "amount_value": -100000.0,
+          "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 102/2026/ZM"
+        },
+        {
+          "budget_change_id": "103/2026/ZM",
+          "raw_codes": [
+            "8115"
+          ],
+          "amount": "124 800,00",
+          "amount_value": 124800.0,
+          "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 103/2026/ZM"
+        },
+        {
+          "budget_change_id": "104/2026/ZM",
+          "raw_codes": [
+            "8115"
+          ],
+          "amount": "100 000,00",
+          "amount_value": 100000.0,
+          "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 104/2026/ZM"
+        },
+        {
+          "budget_change_id": "105/2026/ZM",
+          "raw_codes": [
+            "8115"
+          ],
+          "amount": "200 000,00",
+          "amount_value": 200000.0,
+          "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 105/2026/ZM"
+        },
+        {
+          "budget_change_id": "107/2026/ZM",
+          "raw_codes": [
+            "8115"
+          ],
+          "amount": "-16 534 392,00",
+          "amount_value": -16534392.0,
+          "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 107/2026/ZM"
+        },
+        {
+          "budget_change_id": "110/2026/ZM",
+          "raw_codes": [
+            "8115"
+          ],
+          "amount": "2 962 002,50",
+          "amount_value": 2962002.5,
+          "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 110/2026/ZM"
+        },
+        {
+          "budget_change_id": "108/2026/ZM",
+          "raw_codes": [
+            "811"
+          ],
+          "amount": "5 300 000,00",
+          "amount_value": 5300000.0,
+          "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 108/2026/ZM"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Rozpočtová změna č. 100/2026/ZM",
+      "text": "Úprava příjmů dle skutečnosti."
+    },
+    {
+      "title": "Rozpočtová změna č. 101/2026/ZM",
+      "text": "Dne 11.11.2026 přijalo město Litovel na svůj účet pojistné plnění od Hasičské vzájemné pojišťovny, a.s. týkající se povodní."
+    },
+    {
+      "title": "Rozpočtová změna č. 102/2026/ZM",
+      "text": "Dne 5.10.2026 přijalo město Litovel na svůj účet vratku dotace ve výši 100 000,00 Kč od TJ Vodní sporty Litovel, která byla určena na organizační zajištění soutěže BOBR CUP."
+    },
+    {
+      "title": "Rozpočtová změna č. 103/2026/ZM",
+      "text": "Dne 24.9.2026 požádal vedoucí OŠKS o navýšení provozního příspěvku pro ZŠ Jungmannova."
+    },
+    {
+      "title": "Rozpočtová změna č. 104/2026/ZM",
+      "text": "Dne 23.11.2026 požádal vedoucí OŠKS o navýšení provozního příspěvku pro ZŠ a MŠ Nasobůrky."
+    },
+    {
+      "title": "Rozpočtová změna č. 105/2026/ZM",
+      "text": "Rozpočtová změna na základě usnesení RM/2537/80/2026 týkající se dotace ve prospěch TJ Tatran Litovel na údržbu sportovního areálu kopané."
+    },
+    {
+      "title": "Rozpočtová změna č. 106/2026/ZM",
+      "text": "V rozpočtu byla rozpočtováno účelová neinvestiční dotace na akci pro Fotovoltaika pro ČOV Litovel ve výši 3 344 988,76 Kč. Příjem této dotace v roce 2026 nebude. Je nutná úprava rozpočtu dle skutečnosti."
+    },
+    {
+      "title": "Rozpočtová změna č. 107/2026/ZM",
+      "text": "Rozpočtová změna týkající se akcí, které nebyly v roce 2026 realizovány."
+    },
+    {
+      "title": "Rozpočtová změna č. 108/2026/ZM",
+      "text": "Dne 26.11.2026 požádal vedoucí OŽP rozpočtovou změnu."
+    },
+    {
+      "title": "Rozpočtová změna č. 109/2026/ZM",
+      "text": "Tato rozpočtová změna řeší přesun výdajů rozpočtovaných na mzdy a odvody na odpovídající paragrafy a vychází z předpokládaného čerpání."
+    },
+    {
+      "title": "Rozpočtová změna č. 110/2026/ZM",
+      "text": "Ve schváleném rozpočtu jsou rozpočtovány výdaje na akci Litovel – chodník Olomoucká. Na tuto akci byla přiznána dotace od MMR ČR a její příjem se očekává až v roce 2027. V tomto roce je nutné výdaje, které splňují dotační podmínky, označit účelovým znakem a předfinancovat dotační podíl. Hodnoty vychází z údajů dotačních košilek a informací známých finančnímu odboru k 1.12.2026."
+    }
+  ],
+  "source_pdf": "resources/rozpoctova-opatreni/rozpoctove_opatreni_c._21_2026_dne_10.12._2026.pdf",
+  "text_raw": "Město Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\nRozpočtové opatření č. 21/2026 schválené Zastupitelstvem města Litovel\ndne 10. prosince 2026\nRozpočtové opatření bylo schváleno na 2. zasedání zastupitelstva města Litovel dne 10. prosince 2026 na základě\nusnesení UZ-24-2/26.\nZměny v příjmech:\nODPA POL UZ PJ NÁSTROJ ORJ ORG Kč Popis\npříjem z daně z příjmů FO vybírané srážkou\n1113 517 914,37\n.... (RZ 100/2026/ZM)\npříjem z odvodů za odnětí půdy ze ZPF (RZ\n1334 328 275,00\n100/2026/ZM)\npříjem z poplatku za užívání veřejného\n1343 167 469,10\nprostranství (RZ 100/2026/ZM)\npříjem z popl. za obecní systém odpad. hosp.\n1345 194 654,08 a příjem z popl. za odkládání kom. odpadu\n…. (RZ 100/2026/ZM)\npříjem za zkoušku z odborné způsobilosti od\n1353 42 700,00 žadatelů o řidičské oprávnění (RZ\n100/2026/ZM)\npříjem z úhrad za dobývání nerostů a popl.\n1356 129 020,87\nZa geolog. Práce (RZ 100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 25 1 200,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 102 4 000,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 109 150,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 110 4 000,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 111 2 100,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 113 60,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 114 1 150,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 116 2 740,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 117 180,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 119 9 000,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 235 1 200,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 252 13 400,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 253 1 300,00\n100/2026/ZM)\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\npříjem ze správních poplatků (RZ\n1361 254 7 000,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 255 4 500,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 256 500,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 257 7 900,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 258 6 700,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 261 200,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 262 150,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 263 3 900,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 265 400,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 266 100,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 267 100,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 268 1 700,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 270 500,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 272 2 000,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 273 5 000,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 276 1 000,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 278 6 500,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 281 6 400,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 490 300,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 512 600,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 602 377 905,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 603 68 340,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 705 62 200,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 706 10 150,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 719 8 800,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 734 200,00\n100/2026/ZM)\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\npříjem ze správních poplatků (RZ\n1361 801 47 142,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 1 101 473 550,00\n100/2026/ZM)\npříjem ze správních poplatků (RZ\n1361 3 511 53 000,00\n100/2026/ZM)\npříjem z daně z hazardních her s výjimkou\n1386 422 161,45 tech. her neprovozovaných protř. internetu\n(RZ 100/2026/ZM)\npříjem z daně z technických her\n1387 518 815,96 neprovozovaných prostř. internetu (RZ\n100/2026/ZM)\npříjem z poskytování služeb, výrobků, prací,\n3314 2111 13 755,00 výkonů a práv - Městská knihovna (RZ\n100/2026/ZM)\npříjem z poskytování služeb, výrobků, prací,\n3314 2111 1 402 6 980,00 výkonů a práv - Městská knihovna (RZ\n100/2026/ZM)\nMuzeum Litovel - příjmy ze vstupného (RZ\n3315 2111 19 420,00\n100/2026/ZM)\nLitovelské noviny - předplatné (RZ\n3349 2111 245 11 139,00\n100/2026/ZM)\nLitovelské noviny - inzerce (RZ\n3349 2111 246 44 347,20\n100/2026/ZM)\n3412 2111 334 541 787,04 Koupaliště - vstupné (RZ 100/2026/ZM)\n3632 2111 45 064,64 hřbitovní poplatky (RZ 100/2026/ZM)\npříjem z poskytování služeb, výrobků, prací,\n3639 2111 8 194,34\nvýkonů a práv (RZ 100/2026/ZM)\npříjem z poskytování služeb, výrobků, prací,\n3722 2111 93 802,14 výkonů a práv - svoz kom. Odp. (RZ\n100/2026/ZM)\npříjem z poskytování služeb, výrobků, prací,\n6171 2111 13 530,00 výkonů a práv - hlášení MR, pronájem vitrín\naj. (RZ 100/2026/ZM)\npříjem z poskytování služeb, výrobků, prací,\n6171 2111 314 830,00 výkonů a práv - hlášení MR, pronájem vitrín\naj. (RZ 100/2026/ZM)\npříjem z poskytování služeb, výrobků, prací,\n6171 2111 316 1 000,00 výkonů a práv - hlášení MR, pronájem vitrín\naj. (RZ 100/2026/ZM)\nMuzeum - příjmy z prodeje zboží (RZ\n3315 2112 7 827,00\n100/2026/ZM)\nostatní příjmy z vlastní činnosti - věcná\n3639 2119 21 539,21\nbřemena (RZ 100/2026/ZM)\npříjmy z pronájmu nebo pachtu pozemků\n3639 2131 383 6 485,60\n(RZ 100/2026/ZM)\n1 111\n6310 2141 příjmy z úroků (RZ 100/2026/ZM)\n111,00\npříjem sankčních plateb přijatých od státu,\n2169 2211 1 103 20 000,00\nobcí a krajů (RZ 100/2026/ZM)\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\npříjem sankčních plateb přijatých od jiných\n2169 2212 1 101 2 500,00\nosob -stavební (RZ 100/2026/ZM)\npříjem sankčních plateb přijatých od jiných\n2219 2212 770 360,00 osob ostatní zál. poz. kom. (RZ\n100/2026/ZM)\npříjem sankčních plateb přijatých od jiných\n3769 2212 708 7 500,00\nosob - ČIŽP (RZ 100/2026/ZM)\npříjem sankčních plateb přijatých od jiných\n3769 2212 784 1 000,00\nosob - pokuty ŽP (RZ 100/2026/ZM)\npříjem sankčních plateb přijatých od jiných\n5512 2212 799 575 000,00 osob - požár. ochr. - dobr. část(RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n1031 2324 360 712,00 pěstební činnosti - AOPK (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n2229 2324 3 144,96 pěstební činnosti - ostatní zál. V sil.\nDopr.(RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n2333 2324 137 466,00 pěstební činnosti - Radniční Morava (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n2369 2324 2 500,00 ostat. správa ve vod. hosp.(RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3314 2324 4 025,14\nMěstská knihovna (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3314 2324 302 1 407,39\nMěstská knihovna (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3314 2324 303 5 773,60\nMěstská knihovna (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3314 2324 305 1 129,41\nMěstská knihovna (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3315 2324 14 609,42\nMuzeum(RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3315 2324 18 000 000 1 500,00\nMuzeum (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3326 2324 301 3 000 000 7 843,69\nkapličky (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3326 2324 311 105,09\nkapličky (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3349 2324 480,00\nostatní zál. sděl. prostř.(RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3392 2324 44 2 280,00\nMěstský klub (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3392 2324 301 3 000 000 29 723,94 zájmová činnost v kultuře (RZ\n100/2026/ZM)\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\npřijaté neinvestiční příspěvky a náhrady -\n3392 2324 306 148,48 zájmová činnost v kultuře (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3392 2324 309 2 774,30 zájmová činnost v kultuře (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3392 2324 310 11 682,89 zájmová činnost v kultuře (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3392 2324 311 12 494,24 zájmová činnost v kultuře (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3412 2324 3 000 334 39 942,66\nkoupaliště (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3412 2324 510,00 sportovní zařízení ve vlastnictví obce (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3412 2324 302 7 479,28 sportovní zařízení ve vlastnictví obce (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3412 2324 303 619,95 sportovní zařízení ve vlastnictví obce (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3612 2324 1 770,00\nbytové hospodářství (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3612 2324 12 000 000 448,00\nbytové hospodářství (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3613 2324 1 960,00\nnebytové hospodářství (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3631 2324 3 000 000 71 591,24\nveřejné osvětlení (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3631 2324 301 608,49\nveřejné osvětlení (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3631 2324 302 455,50\nveřejné osvětlení (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3631 2324 305 460,84\nveřejné osvětlení (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3631 2324 306 769,70\nveřejné osvětlení (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3631 2324 311 336,48\nveřejné osvětlení (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3632 2324 560 26 907,00\npohřebné(RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3632 2324 302 340,50\npohřebnictví (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3639 2324 314 668,36\nkom. sl. a úz. rozvoj (RZ 100/2026/ZM)\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\npřijaté neinvestiční příspěvky a náhrady -\n3639 2324 3 000 000 1 650,00\nkom. sl. a úz. rozvoj (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n3722 2324 103 038,40\nsvoz kom. Odp. (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady (RZ\n3725 2324 404 061,67\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n5311 2324 4 200,00 bezpečnost a veřejný pořádek (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n5511 2324 883,61 požární ochrana - prof. část (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n5511 2324 15 000 000 9 326,65 požární ochrana - prof. část (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n5512 2324 309 3 298,96 požární ochrana - dobr. část (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n5512 2324 311 1 595,61 požární ochrana - dobr. část (RZ\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady (RZ\n6112 2324 900,00\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n6171 2324 46 289,73\nčinnost místní správy (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady -\n6171 2324 1 000 000 55 002,48\nčinnost místní správy (RZ 100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady (RZ\n6409 2324 4 329,67\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady (RZ\n6409 2324 490 7 000,00\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady (RZ\n6409 2324 803 2 500,00\n100/2026/ZM)\npřijaté neinvestiční příspěvky a náhrady (RZ\n6409 2324 4 900 440 300,00\n100/2026/ZM)\n6409 2329 3 417,00 ostatní nedaňové příjmy (RZ 100/2026/ZM\npříjem z prodeje pozemků (RZ\n3639 3111 539 700,00\n100/2026/ZM)\npřijaté pojistné plnění - povodně (RZ\n6320 2322 888 1 718 151,00\n101/2026/ZM)\nMŽP ČR - účelová neinv. dotace - Instalace\n4216 15501 5 148 3 003 660 -3 344 988,76 fotovoltaické elektrárny na ČOV Litovel\n(RZ 106/2026/ZM)\nZměny ve výdajích:\nODPA POL UZ PJ NÁSTROJ ORJ ORG Kč Popis\nSpolek TJ Vodní sporty Litovel -\n3419 5222 4 000 000 -100 000,00\ndotace na org. zajištění sportovní\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\nsoutěže BOBR CUP (RZ\n102/2026/ZM)\nZŠ Jungmannova - neinvestiční\n3113 5331 46 4 000 000 124 800,00\npříspěvek (RZ 103/2026/ZM)\nZŠ a MŠ Nasobůrky - neinvestiční\n3113 5331 47 4 000 000 100 000,00 příspěvek na provoz (RZ\n104/2026/ZM)\nTJ Tatran Litovel - dotace na údržbu\n3419 5222 4 000 423 200 000,00 sportovního areálu kopané (RZ\n105/2026/ZM)\nMŽP ČR - účel. inv. dotace -\nInstalace fotovoltaické elektrárny na\n2321 6121 15501 5 148 3 003 660 -3 344 988,76\nČOV Litovel - čerpání (RZ\n106/2026/ZM)\nLitovel - rekonstrukce ul.\n2212 6121 3 003 457 -3 500 000,00 Havlíčkova a Boskovicova (RZ\n107/2026/ZM)\nČOV Litovel - míchače kalů (RZ\n2321 6121 3 003 664 -7 650 000,00\n107/2026/ZM)\nvýkupy pozemků - Pavlínka (RZ\n3639 6130 3 003 454 -4 744 004,00\n107/2026/ZM)\nLitovel - úprava prostoru pře\n3639 6121 3 003 666 -640 388,00 autobus. nádražím (RZ\n107/2026/ZM)\nceloplošná deratizace (RZ\n1014 5169 7 000 000 -52 179,00\n108/2026/ZM)\nnáklady na lesní hosp. a myslivost\n1039 5139 7 000 000 -17 061,00\n(RZ 108/2026/ZM)\nnáklady na lesní hosp. a myslivost\n1039 5169 7 000 000 -23 000,00\n(RZ 108/2026/ZM)\n3733 5169 7 000 000 -150 000,00 rozbory (RZ 108/2026/ZM)\nodborné ošetření a výsadba dřevin,\n3745 5169 7 000 000 -300 000,00\n.... (RZ 108/2026/ZM)\nsolární sušárna kalů - kompenzační\n1037 5169 7 000 781 -58 887,00 opatření - založení remízku Šargoun\n(RZ 108/2026/ZM)\nrevitalizace Novozámecké aleje -\n3745 5169 7 000 783 -40 113,00\núdržba dle SoD (RZ 108/2026/ZM)\nnáhradní péče o odebraná zvířata\n1014 5169 7 000 791 -75 000,00\n(RZ 108/2026/ZM)\nsvoz kom. odpadu (RZ\n3722 5169 7 000 000 716 240,00\n108/2026/ZM)\nsvoz kom. odpadu (RZ\n3722 5169 7 000 000 300 000,00\n108/2026/ZM)\nplaty zam-ců v pracovním poměru\n6171 5011 1 000 000 -1 040 000,00\n(RZ 109/2026/ZM)\npovinné pojistné na soc. zabezp. a\n6171 5031 1 000 000 -220 000,00 příspěv. na stát. pol. zam. (RZ\n109/2026/ZM)\npovinné pojistné na veřejné zdr. poj.\n6171 5032 1 000 000 -81 000,00\n(RZ 109/2026/ZM)\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\nplaty zam-ců v pracovním poměru\n3314 5011 1 000 000 150 000,00\n(RZ 109/2026/ZM)\nplaty zam-ců v pracovním poměru\n3349 5011 1 000 000 110 000,00\n(RZ 109/2026/ZM)\npovinné pojistné na soc. zabezp. a\n3349 5031 1 000 000 27 000,00 příspěv. na stát. pol. zam. (RZ\n109/2026/ZM)\npovinné pojistné na veřejné zdr. poj.\n3349 5032 1 000 000 10 000,00\n(RZ 109/2026/ZM)\nplaty zam-ců v pracovním poměru\n3612 5011 1 000 000 130 000,00\n(RZ 109/2026/ZM)\npovinné pojistné na sociální\n3612 5031 1 000 000 32 000,00 zabezpečení a příspěvek na státní\npol. zam. (RZ 109/2026/ZM)\npovinné pojistné na veřejné zdr. poj.\n3612 5032 1 000 000 12 000,00\n(RZ 109/2026/ZM)\nplaty zam-ců v pracovním poměru\n5311 5011 1 000 000 650 000,00\n(RZ 109/2026/ZM)\npovinné pojistné na soc. zabezp. a\n5311 5031 1 000 000 161 000,00 příspěv. na stát. pol. zam. (RZ\n109/2026/ZM)\npovinné pojistné na veřejné zdr. poj.\n5311 5032 1 000 000 59 000,00\n(RZ 109/2026/ZM)\nLitovel - chodník Olomoucká -\n2212 6121 17519 5 149 3 003 581 2 962 002,50 předfinancování dotačních výdajů\n(RZ 110/2026/ZM)\nZměny ve financování:\nODPA POL UZ PJ NÁSTROJ ORJ ORG Kč Popis\nzměna stavu krátkodobých prostředků\n8115 -9 097 562,33 na bankovních účtech ... (RZ\n100/2026/ZM)\nzměna stavu krátkodobých prostředků\n8115 -1 718 151,00 na bankovních účtech ... (RZ\n101/2026/ZM)\nzměna stavu krátkodobých prostředků\n8115 -100 000,00 na bankovních účtech ... (RZ\n102/2026/ZM)\nzměna stavu krátkodobých prostředků\n8115 124 800,00 na bankovních účtech ... (RZ\n103/2026/ZM)\nzměna stavu krátkodobých prostředků\n8115 100 000,00 na bankovních účtech ... (RZ\n104/2026/ZM)\nzměna stavu krátkodobých prostředků\n8115 200 000,00 na bankovních účtech ... (RZ\n105/2026/ZM)\nzměna stavu krátkodobých prostředků\n8115 -16 534 392,00 na bankovních účtech ... (RZ\n107/2026/ZM)\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\nzměna stavu krátkodobých prostředků\n8115 300 000,00 na bankovních účtech ... (RZ\n108/2026/ZM)\nzměna stavu krátkodobých prostředků\n8115 2 962 002,50 na bankovních účtech ... (RZ\n110/2026/ZM)\nRozpočtová změna č. 100/2026/ZM\nÚprava příjmů dle skutečnosti.\nRozpočtová změna č. 101/2026/ZM\nDne 11.11.2026 přijalo město Litovel na svůj účet pojistné plnění od Hasičské vzájemné pojišťovny, a.s. týkající se\npovodní.\nRozpočtová změna č. 102/2026/ZM\nDne 5.10.2026 přijalo město Litovel na svůj účet vratku dotace ve výši 100 000,00 Kč od TJ Vodní sporty Litovel, která\nbyla určena na organizační zajištění soutěže BOBR CUP.\nRozpočtová změna č. 103/2026/ZM\nDne 24.9.2026 požádal vedoucí OŠKS o navýšení provozního příspěvku pro ZŠ Jungmannova.\nRozpočtová změna č. 104/2026/ZM\nDne 23.11.2026 požádal vedoucí OŠKS o navýšení provozního příspěvku pro ZŠ a MŠ Nasobůrky.\nRozpočtová změna č. 105/2026/ZM\nRozpočtová změna na základě usnesení RM/2537/80/2026 týkající se dotace ve prospěch TJ Tatran Litovel na údržbu\nsportovního areálu kopané.\nRozpočtová změna č. 106/2026/ZM\nV rozpočtu byla rozpočtováno účelová neinvestiční dotace na akci pro Fotovoltaika pro ČOV Litovel ve výši 3 344\n988,76 Kč. Příjem této dotace v roce 2026 nebude. Je nutná úprava rozpočtu dle skutečnosti.\nRozpočtová změna č. 107/2026/ZM\nRozpočtová změna týkající se akcí, které nebyly v roce 2026 realizovány.\nRozpočtová změna č. 108/2026/ZM\nDne 26.11.2026 požádal vedoucí OŽP rozpočtovou změnu.\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100\nMěsto Litovel\nNám. Př. Otakara 778/1b\n784 01 Litovel\nRozpočtová změna č. 109/2026/ZM\nTato rozpočtová změna řeší přesun výdajů rozpočtovaných na mzdy a odvody na odpovídající paragrafy a vychází z\npředpokládaného čerpání.\nRozpočtová změna č. 110/2026/ZM\nVe schváleném rozpočtu jsou rozpočtovány výdaje na akci Litovel – chodník Olomoucká. Na tuto akci byla přiznána\ndotace od MMR ČR a její příjem se očekává až v roce 2027. V tomto roce je nutné výdaje, které splňují dotační\npodmínky, označit účelovým znakem a předfinancovat dotační podíl. Hodnoty vychází z údajů dotačních košilek a\ninformací známých finančnímu odboru k 1.12.2026.\nVe Zveřejněném rozpočtovém opatření mohou být napraveny administrativní pochybení zjištěná při pořizování do\nIS GINIS, tyto případné provedené nápravy nemají vliv na původní charakter a finanční objem záměrů přijatých\nschvalujícím orgánem.\nDo listinné podoby je možno nahlédnout v kanceláři vedoucího finančního odboru Městského úřadu v Litovli.\nZpracovala: Ing. Veronika Haplová\nreferentka finančního odboru\nSchválil: Ing. Jaromír Kolář\nvedoucí finančního odboru\nV Litovli 29.12.2026\nMěsto Litovel ID datové schránky: 4rub4s3 e-mail: sekretariat@mestolitovel.cz\nIČO 229138 Tel.: +420 585 153 111 www.litovel.eu\nč. účtu: 3620811/0100",
+  "resolution_links": [
+    {
+      "resolution_id": "UZ-24-2/26",
+      "relation": "approves_opatreni",
+      "source": "ro_header"
+    },
+    {
+      "resolution_id": "UR-60-2/26",
+      "relation": "mentions_budget_change",
+      "budget_change_ids": [
+        "100/2026/ZM",
+        "101/2026/ZM",
+        "102/2026/ZM",
+        "103/2026/ZM",
+        "104/2026/ZM",
+        "105/2026/ZM",
+        "106/2026/ZM",
+        "107/2026/ZM",
+        "108/2026/ZM"
+      ]
+    },
+    {
+      "resolution_id": "UZ-24-2/26",
+      "relation": "mentions_budget_change",
+      "budget_change_ids": [
+        "100/2026/ZM",
+        "101/2026/ZM",
+        "102/2026/ZM",
+        "103/2026/ZM",
+        "104/2026/ZM",
+        "105/2026/ZM",
+        "106/2026/ZM",
+        "107/2026/ZM",
+        "108/2026/ZM",
+        "109/2026/ZM",
+        "110/2026/ZM"
+      ]
+    }
+  ]
+}
