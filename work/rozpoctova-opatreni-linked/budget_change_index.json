@@ -38560,6 +38560,44 @@
     "plain_title": "Školní jídelna - oprava jističů",
     "affected_place": "Školní jídelna / oprava jističů"
   },
+  "194/2026/RM": {
+    "opatreni_id": "RO/22/2026",
+    "rows": [
+      {
+        "section_type": "prijmy",
+        "row_number": 1,
+        "amount": "5 769 958,59",
+        "amount_value": 5769958.59,
+        "description": "MŽP ČR -účel. inv. dotace pro TS Litovel - Technické služby Litovel - administrativní budova (RZ 194/2026/RM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 2,
+        "amount": "5 984 005,58",
+        "amount_value": 5984005.58,
+        "description": "TS Litovel - splátka NFV (RZ 194/2026/RM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 1,
+        "amount": "5 769 958,59",
+        "amount_value": 5769958.59,
+        "description": "MŽP ČR - úč. inv. dotace pro TS Litovel - projekt Technické služby Litovel - administrativní budova (RZ 194/2026/RM"
+      },
+      {
+        "section_type": "financovani",
+        "row_number": 1,
+        "amount": "-5 984 005,58",
+        "amount_value": -5984005.58,
+        "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 194/2026/RM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-87-3/26"
+    ],
+    "plain_title": "Dne 9.12.2026 obdrželo město Litovel na svůj účet od MŽP ČR účelovou investiční dotaci ve výši 5 769 958,59 Kč určenou pro TS Litovel na projekt Technické služby Litovel – administrativní budova",
+    "affected_place": ""
+  },
   "1/2026/ZM": {
     "opatreni_id": "RO/1/2026",
     "rows": [
@@ -41545,6 +41583,1294 @@
     ],
     "plain_title": "Aktivní Litovel s.r.o. - dobrovolný příplatek mimo ZK",
     "affected_place": "Aktivní Litovel s.r.o / dobrovolný příplatek mimo ZK"
+  },
+  "100/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "prijmy",
+        "row_number": 1,
+        "amount": "517 914,37",
+        "amount_value": 517914.37,
+        "description": "příjem z daně z příjmů FO vybírané srážkou .... (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 2,
+        "amount": "328 275,00",
+        "amount_value": 328275.0,
+        "description": "příjem z odvodů za odnětí půdy ze ZPF (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 3,
+        "amount": "167 469,10",
+        "amount_value": 167469.1,
+        "description": "příjem z poplatku za užívání veřejného prostranství (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 4,
+        "amount": "194 654,08",
+        "amount_value": 194654.08,
+        "description": "příjem z popl. za obecní systém odpad. hosp. a příjem z popl. za odkládání kom. odpadu …. (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 5,
+        "amount": "42 700,00",
+        "amount_value": 42700.0,
+        "description": "příjem za zkoušku z odborné způsobilosti od žadatelů o řidičské oprávnění (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 6,
+        "amount": "129 020,87",
+        "amount_value": 129020.87,
+        "description": "příjem z úhrad za dobývání nerostů a popl. Za geolog. Práce (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 7,
+        "amount": "1 200,00",
+        "amount_value": 1200.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 8,
+        "amount": "4 000,00",
+        "amount_value": 4000.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 9,
+        "amount": "150,00",
+        "amount_value": 150.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 10,
+        "amount": "4 000,00",
+        "amount_value": 4000.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 11,
+        "amount": "2 100,00",
+        "amount_value": 2100.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 12,
+        "amount": "60,00",
+        "amount_value": 60.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 13,
+        "amount": "1 150,00",
+        "amount_value": 1150.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 14,
+        "amount": "2 740,00",
+        "amount_value": 2740.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 15,
+        "amount": "180,00",
+        "amount_value": 180.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 16,
+        "amount": "9 000,00",
+        "amount_value": 9000.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 17,
+        "amount": "1 200,00",
+        "amount_value": 1200.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 18,
+        "amount": "13 400,00",
+        "amount_value": 13400.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 19,
+        "amount": "1 300,00",
+        "amount_value": 1300.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 20,
+        "amount": "4 500,00",
+        "amount_value": 4500.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 21,
+        "amount": "500,00",
+        "amount_value": 500.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 22,
+        "amount": "7 900,00",
+        "amount_value": 7900.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 23,
+        "amount": "6 700,00",
+        "amount_value": 6700.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 24,
+        "amount": "200,00",
+        "amount_value": 200.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 25,
+        "amount": "150,00",
+        "amount_value": 150.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 26,
+        "amount": "3 900,00",
+        "amount_value": 3900.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 27,
+        "amount": "400,00",
+        "amount_value": 400.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 28,
+        "amount": "100,00",
+        "amount_value": 100.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 29,
+        "amount": "100,00",
+        "amount_value": 100.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 30,
+        "amount": "1 700,00",
+        "amount_value": 1700.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 31,
+        "amount": "500,00",
+        "amount_value": 500.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 32,
+        "amount": "2 000,00",
+        "amount_value": 2000.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 33,
+        "amount": "5 000,00",
+        "amount_value": 5000.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 34,
+        "amount": "1 000,00",
+        "amount_value": 1000.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 35,
+        "amount": "6 500,00",
+        "amount_value": 6500.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 36,
+        "amount": "6 400,00",
+        "amount_value": 6400.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 37,
+        "amount": "300,00",
+        "amount_value": 300.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 38,
+        "amount": "600,00",
+        "amount_value": 600.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 39,
+        "amount": "377 905,00",
+        "amount_value": 377905.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 40,
+        "amount": "68 340,00",
+        "amount_value": 68340.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 41,
+        "amount": "62 200,00",
+        "amount_value": 62200.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 42,
+        "amount": "10 150,00",
+        "amount_value": 10150.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 43,
+        "amount": "8 800,00",
+        "amount_value": 8800.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 44,
+        "amount": "200,00",
+        "amount_value": 200.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 45,
+        "amount": "473 550,00",
+        "amount_value": 473550.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 46,
+        "amount": "53 000,00",
+        "amount_value": 53000.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 47,
+        "amount": "422 161,45",
+        "amount_value": 422161.45,
+        "description": "příjem z daně z hazardních her s výjimkou tech. her neprovozovaných protř. internetu (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 48,
+        "amount": "518 815,96",
+        "amount_value": 518815.96,
+        "description": "příjem z daně z technických her neprovozovaných prostř. internetu (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 49,
+        "amount": "13 755,00",
+        "amount_value": 13755.0,
+        "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - Městská knihovna (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 50,
+        "amount": "6 980,00",
+        "amount_value": 6980.0,
+        "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - Městská knihovna (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 51,
+        "amount": "19 420,00",
+        "amount_value": 19420.0,
+        "description": "Muzeum Litovel - příjmy ze vstupného (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 52,
+        "amount": "11 139,00",
+        "amount_value": 11139.0,
+        "description": "Litovelské noviny - předplatné (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 53,
+        "amount": "44 347,20",
+        "amount_value": 44347.2,
+        "description": "Litovelské noviny - inzerce (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 54,
+        "amount": "541 787,04",
+        "amount_value": 541787.04,
+        "description": "Koupaliště - vstupné (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 55,
+        "amount": "45 064,64",
+        "amount_value": 45064.64,
+        "description": "hřbitovní poplatky (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 56,
+        "amount": "8 194,34",
+        "amount_value": 8194.34,
+        "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 57,
+        "amount": "93 802,14",
+        "amount_value": 93802.14,
+        "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - svoz kom. Odp. (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 58,
+        "amount": "13 530,00",
+        "amount_value": 13530.0,
+        "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - hlášení MR, pronájem vitrín aj. (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 59,
+        "amount": "830,00",
+        "amount_value": 830.0,
+        "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - hlášení MR, pronájem vitrín aj. (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 60,
+        "amount": "1 000,00",
+        "amount_value": 1000.0,
+        "description": "příjem z poskytování služeb, výrobků, prací, výkonů a práv - hlášení MR, pronájem vitrín aj. (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 61,
+        "amount": "7 827,00",
+        "amount_value": 7827.0,
+        "description": "Muzeum - příjmy z prodeje zboží (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 62,
+        "amount": "21 539,21",
+        "amount_value": 21539.21,
+        "description": "ostatní příjmy z vlastní činnosti - věcná břemena (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 63,
+        "amount": "6 485,60",
+        "amount_value": 6485.6,
+        "description": "příjmy z pronájmu nebo pachtu pozemků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 64,
+        "amount": "1 111 111,00",
+        "amount_value": 1111111.0,
+        "description": "příjmy z úroků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 65,
+        "amount": "20 000,00",
+        "amount_value": 20000.0,
+        "description": "příjem sankčních plateb přijatých od státu, obcí a krajů (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 66,
+        "amount": "770 360,00",
+        "amount_value": 770360.0,
+        "description": "příjem sankčních plateb přijatých od jiných osob ostatní zál. poz. kom. (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 67,
+        "amount": "7 500,00",
+        "amount_value": 7500.0,
+        "description": "příjem sankčních plateb přijatých od jiných osob - ČIŽP (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 68,
+        "amount": "1 000,00",
+        "amount_value": 1000.0,
+        "description": "příjem sankčních plateb přijatých od jiných osob - pokuty ŽP (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 69,
+        "amount": "575 000,00",
+        "amount_value": 575000.0,
+        "description": "příjem sankčních plateb přijatých od jiných osob - požár. ochr. - dobr. část(RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 70,
+        "amount": "360 712,00",
+        "amount_value": 360712.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - pěstební činnosti - AOPK (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 71,
+        "amount": "3 144,96",
+        "amount_value": 3144.96,
+        "description": "přijaté neinvestiční příspěvky a náhrady - pěstební činnosti - ostatní zál. V sil. Dopr.(RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 72,
+        "amount": "137 466,00",
+        "amount_value": 137466.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - pěstební činnosti - Radniční Morava (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 73,
+        "amount": "2 500,00",
+        "amount_value": 2500.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - ostat. správa ve vod. hosp.(RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 74,
+        "amount": "4 025,14",
+        "amount_value": 4025.14,
+        "description": "přijaté neinvestiční příspěvky a náhrady - Městská knihovna (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 75,
+        "amount": "1 407,39",
+        "amount_value": 1407.39,
+        "description": "přijaté neinvestiční příspěvky a náhrady - Městská knihovna (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 76,
+        "amount": "5 773,60",
+        "amount_value": 5773.6,
+        "description": "přijaté neinvestiční příspěvky a náhrady - Městská knihovna (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 77,
+        "amount": "1 129,41",
+        "amount_value": 1129.41,
+        "description": "přijaté neinvestiční příspěvky a náhrady - Městská knihovna (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 78,
+        "amount": "14 609,42",
+        "amount_value": 14609.42,
+        "description": "přijaté neinvestiční příspěvky a náhrady - Muzeum(RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 79,
+        "amount": "1 500,00",
+        "amount_value": 1500.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - Muzeum (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 80,
+        "amount": "7 843,69",
+        "amount_value": 7843.69,
+        "description": "přijaté neinvestiční příspěvky a náhrady - kapličky (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 81,
+        "amount": "105,09",
+        "amount_value": 105.09,
+        "description": "přijaté neinvestiční příspěvky a náhrady - kapličky (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 82,
+        "amount": "480,00",
+        "amount_value": 480.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - ostatní zál. sděl. prostř.(RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 83,
+        "amount": "2 280,00",
+        "amount_value": 2280.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - Městský klub (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 84,
+        "amount": "29 723,94",
+        "amount_value": 29723.94,
+        "description": "přijaté neinvestiční příspěvky a náhrady - zájmová činnost v kultuře (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 85,
+        "amount": "2 774,30",
+        "amount_value": 2774.3,
+        "description": "přijaté neinvestiční příspěvky a náhrady - zájmová činnost v kultuře (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 86,
+        "amount": "11 682,89",
+        "amount_value": 11682.89,
+        "description": "přijaté neinvestiční příspěvky a náhrady - zájmová činnost v kultuře (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 87,
+        "amount": "12 494,24",
+        "amount_value": 12494.24,
+        "description": "přijaté neinvestiční příspěvky a náhrady - zájmová činnost v kultuře (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 88,
+        "amount": "39 942,66",
+        "amount_value": 39942.66,
+        "description": "přijaté neinvestiční příspěvky a náhrady - koupaliště (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 89,
+        "amount": "510,00",
+        "amount_value": 510.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - sportovní zařízení ve vlastnictví obce (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 90,
+        "amount": "7 479,28",
+        "amount_value": 7479.28,
+        "description": "přijaté neinvestiční příspěvky a náhrady - sportovní zařízení ve vlastnictví obce (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 91,
+        "amount": "619,95",
+        "amount_value": 619.95,
+        "description": "přijaté neinvestiční příspěvky a náhrady - sportovní zařízení ve vlastnictví obce (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 92,
+        "amount": "1 770,00",
+        "amount_value": 1770.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - bytové hospodářství (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 93,
+        "amount": "448,00",
+        "amount_value": 448.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - bytové hospodářství (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 94,
+        "amount": "1 960,00",
+        "amount_value": 1960.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - nebytové hospodářství (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 95,
+        "amount": "71 591,24",
+        "amount_value": 71591.24,
+        "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 96,
+        "amount": "608,49",
+        "amount_value": 608.49,
+        "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 97,
+        "amount": "455,50",
+        "amount_value": 455.5,
+        "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 98,
+        "amount": "460,84",
+        "amount_value": 460.84,
+        "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 99,
+        "amount": "769,70",
+        "amount_value": 769.7,
+        "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 100,
+        "amount": "336,48",
+        "amount_value": 336.48,
+        "description": "přijaté neinvestiční příspěvky a náhrady - veřejné osvětlení (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 101,
+        "amount": "26 907,00",
+        "amount_value": 26907.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - pohřebné(RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 102,
+        "amount": "340,50",
+        "amount_value": 340.5,
+        "description": "přijaté neinvestiční příspěvky a náhrady - pohřebnictví (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 103,
+        "amount": "314 668,36",
+        "amount_value": 314668.36,
+        "description": "přijaté neinvestiční příspěvky a náhrady - kom. sl. a úz. rozvoj (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 104,
+        "amount": "103 038,40",
+        "amount_value": 103038.4,
+        "description": "přijaté neinvestiční příspěvky a náhrady - svoz kom. Odp. (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 105,
+        "amount": "404 061,67",
+        "amount_value": 404061.67,
+        "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 106,
+        "amount": "4 200,00",
+        "amount_value": 4200.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - bezpečnost a veřejný pořádek (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 107,
+        "amount": "883,61",
+        "amount_value": 883.61,
+        "description": "přijaté neinvestiční příspěvky a náhrady - požární ochrana - prof. část (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 108,
+        "amount": "9 326,65",
+        "amount_value": 9326.65,
+        "description": "přijaté neinvestiční příspěvky a náhrady - požární ochrana - prof. část (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 109,
+        "amount": "3 298,96",
+        "amount_value": 3298.96,
+        "description": "přijaté neinvestiční příspěvky a náhrady - požární ochrana - dobr. část (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 110,
+        "amount": "1 595,61",
+        "amount_value": 1595.61,
+        "description": "přijaté neinvestiční příspěvky a náhrady - požární ochrana - dobr. část (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 111,
+        "amount": "900,00",
+        "amount_value": 900.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 112,
+        "amount": "46 289,73",
+        "amount_value": 46289.73,
+        "description": "přijaté neinvestiční příspěvky a náhrady - činnost místní správy (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 113,
+        "amount": "55 002,48",
+        "amount_value": 55002.48,
+        "description": "přijaté neinvestiční příspěvky a náhrady - činnost místní správy (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 114,
+        "amount": "4 329,67",
+        "amount_value": 4329.67,
+        "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 115,
+        "amount": "7 000,00",
+        "amount_value": 7000.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 116,
+        "amount": "2 500,00",
+        "amount_value": 2500.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 117,
+        "amount": "300,00",
+        "amount_value": 300.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 118,
+        "amount": "3 417,00",
+        "amount_value": 3417.0,
+        "description": "ostatní nedaňové příjmy (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 119,
+        "amount": "539 700,00",
+        "amount_value": 539700.0,
+        "description": "příjem z prodeje pozemků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 122,
+        "amount": "47 142,00",
+        "amount_value": 47142.0,
+        "description": "příjem ze správních poplatků (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 123,
+        "amount": "111,00",
+        "amount_value": 111.0,
+        "description": "příjem sankčních plateb přijatých od státu, 2169 2211 1 103 20 000,00 obcí a krajů (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 124,
+        "amount": "4 306 148,48",
+        "amount_value": 4306148.48,
+        "description": "přijaté neinvestiční příspěvky a náhrady - zájmová činnost v kultuře (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "prijmy",
+        "row_number": 125,
+        "amount": "1 650,00",
+        "amount_value": 1650.0,
+        "description": "přijaté neinvestiční příspěvky a náhrady - kom. sl. a úz. rozvoj (RZ 100/2026/ZM"
+      },
+      {
+        "section_type": "financovani",
+        "row_number": 1,
+        "amount": "-9 097 562,33",
+        "amount_value": -9097562.33,
+        "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 100/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-60-2/26",
+      "UZ-24-2/26"
+    ],
+    "plain_title": "Úprava příjmů dle skutečnosti",
+    "affected_place": "Úprava příjmů dle skutečnosti"
+  },
+  "101/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "prijmy",
+        "row_number": 120,
+        "amount": "1 718 151,00",
+        "amount_value": 1718151.0,
+        "description": "přijaté pojistné plnění - povodně (RZ 101/2026/ZM"
+      },
+      {
+        "section_type": "financovani",
+        "row_number": 2,
+        "amount": "-1 718 151,00",
+        "amount_value": -1718151.0,
+        "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 101/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-60-2/26",
+      "UZ-24-2/26"
+    ],
+    "plain_title": "přijaté pojistné plnění - povodně",
+    "affected_place": "povodně"
+  },
+  "102/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 32,
+        "amount": "-100 000,00",
+        "amount_value": -100000.0,
+        "description": "Spolek TJ Vodní sporty Litovel - dotace na org. zajištění sportovní soutěže BOBR CUP (RZ 102/2026/ZM"
+      },
+      {
+        "section_type": "financovani",
+        "row_number": 3,
+        "amount": "-100 000,00",
+        "amount_value": -100000.0,
+        "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 102/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-60-2/26",
+      "UZ-24-2/26"
+    ],
+    "plain_title": "Spolek TJ Vodní sporty Litovel - dotace na org. zajištění sportovní soutěže BOBR CUP",
+    "affected_place": "Spolek TJ Vodní sporty Litovel"
+  },
+  "103/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 1,
+        "amount": "124 800,00",
+        "amount_value": 124800.0,
+        "description": "ZŠ Jungmannova - neinvestiční příspěvek (RZ 103/2026/ZM"
+      },
+      {
+        "section_type": "financovani",
+        "row_number": 4,
+        "amount": "124 800,00",
+        "amount_value": 124800.0,
+        "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 103/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-60-2/26",
+      "UZ-24-2/26"
+    ],
+    "plain_title": "ZŠ Jungmannova - neinvestiční příspěvek",
+    "affected_place": "ZŠ Jungmannova / neinvestiční příspěvek"
+  },
+  "104/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 2,
+        "amount": "100 000,00",
+        "amount_value": 100000.0,
+        "description": "ZŠ a MŠ Nasobůrky - neinvestiční příspěvek na provoz (RZ 104/2026/ZM"
+      },
+      {
+        "section_type": "financovani",
+        "row_number": 5,
+        "amount": "100 000,00",
+        "amount_value": 100000.0,
+        "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 104/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-60-2/26",
+      "UZ-24-2/26"
+    ],
+    "plain_title": "ZŠ a MŠ Nasobůrky - neinvestiční příspěvek na provoz",
+    "affected_place": "ZŠ a MŠ Nasobůrky / neinvestiční příspěvek na provoz"
+  },
+  "105/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 3,
+        "amount": "200 000,00",
+        "amount_value": 200000.0,
+        "description": "TJ Tatran Litovel - dotace na údržbu sportovního areálu kopané (RZ 105/2026/ZM"
+      },
+      {
+        "section_type": "financovani",
+        "row_number": 6,
+        "amount": "200 000,00",
+        "amount_value": 200000.0,
+        "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 105/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-60-2/26",
+      "UZ-24-2/26"
+    ],
+    "plain_title": "TJ Tatran Litovel - dotace na údržbu sportovního areálu kopané",
+    "affected_place": "TJ Tatran Litovel / údržbu sportovního areálu kopané"
+  },
+  "106/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "prijmy",
+        "row_number": 121,
+        "amount": "-3 344 988,76",
+        "amount_value": -3344988.76,
+        "description": "MŽP ČR - účelová neinv. dotace - Instalace fotovoltaické elektrárny na ČOV Litovel (RZ 106/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 4,
+        "amount": "-3 344 988,76",
+        "amount_value": -3344988.76,
+        "description": "MŽP ČR - účel. inv. dotace - Instalace fotovoltaické elektrárny na ČOV Litovel - čerpání (RZ 106/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-60-2/26",
+      "UZ-24-2/26"
+    ],
+    "plain_title": "MŽP ČR - účelová neinv. dotace - Instalace fotovoltaické elektrárny na ČOV Litovel",
+    "affected_place": "Instalace fotovoltaické elektrárny na ČOV Litovel"
+  },
+  "107/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 5,
+        "amount": "-3 500 000,00",
+        "amount_value": -3500000.0,
+        "description": "Litovel - rekonstrukce ul. Havlíčkova a Boskovicova (RZ 107/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 6,
+        "amount": "-7 650 000,00",
+        "amount_value": -7650000.0,
+        "description": "ČOV Litovel - míchače kalů (RZ 107/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 7,
+        "amount": "-4 744 004,00",
+        "amount_value": -4744004.0,
+        "description": "výkupy pozemků - Pavlínka (RZ 107/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 8,
+        "amount": "-640 388,00",
+        "amount_value": -640388.0,
+        "description": "Litovel - úprava prostoru pře autobus. nádražím (RZ 107/2026/ZM"
+      },
+      {
+        "section_type": "financovani",
+        "row_number": 7,
+        "amount": "-16 534 392,00",
+        "amount_value": -16534392.0,
+        "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 107/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-60-2/26",
+      "UZ-24-2/26"
+    ],
+    "plain_title": "Rozpočtová změna týkající se akcí, které nebyly v roce 2026 realizovány",
+    "affected_place": "Rozpočtová změna týkající se akcí, které nebyly v roce 2026 realizovány"
+  },
+  "108/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 9,
+        "amount": "-52 179,00",
+        "amount_value": -52179.0,
+        "description": "celoplošná deratizace (RZ 108/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 10,
+        "amount": "-17 061,00",
+        "amount_value": -17061.0,
+        "description": "náklady na lesní hosp. a myslivost (RZ 108/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 11,
+        "amount": "-23 000,00",
+        "amount_value": -23000.0,
+        "description": "náklady na lesní hosp. a myslivost (RZ 108/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 12,
+        "amount": "-150 000,00",
+        "amount_value": -150000.0,
+        "description": "rozbory (RZ 108/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 13,
+        "amount": "-300 000,00",
+        "amount_value": -300000.0,
+        "description": "odborné ošetření a výsadba dřevin, .... (RZ 108/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 14,
+        "amount": "-58 887,00",
+        "amount_value": -58887.0,
+        "description": "solární sušárna kalů - kompenzační opatření - založení remízku Šargoun (RZ 108/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 15,
+        "amount": "-40 113,00",
+        "amount_value": -40113.0,
+        "description": "revitalizace Novozámecké aleje - údržba dle SoD (RZ 108/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 16,
+        "amount": "-75 000,00",
+        "amount_value": -75000.0,
+        "description": "náhradní péče o odebraná zvířata (RZ 108/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 17,
+        "amount": "716 240,00",
+        "amount_value": 716240.0,
+        "description": "svoz kom. odpadu (RZ 108/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 18,
+        "amount": "300 000,00",
+        "amount_value": 300000.0,
+        "description": "svoz kom. odpadu (RZ 108/2026/ZM"
+      },
+      {
+        "section_type": "financovani",
+        "row_number": 9,
+        "amount": "5 300 000,00",
+        "amount_value": 5300000.0,
+        "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 108/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UR-60-2/26",
+      "UZ-24-2/26"
+    ],
+    "plain_title": "Dne 26.11.2026 požádal vedoucí OŽP rozpočtovou změnu",
+    "affected_place": ""
+  },
+  "109/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 19,
+        "amount": "-1 040 000,00",
+        "amount_value": -1040000.0,
+        "description": "platy zam-ců v pracovním poměru (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 20,
+        "amount": "-220 000,00",
+        "amount_value": -220000.0,
+        "description": "povinné pojistné na soc. zabezp. a příspěv. na stát. pol. zam. (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 21,
+        "amount": "-81 000,00",
+        "amount_value": -81000.0,
+        "description": "povinné pojistné na veřejné zdr. poj. (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 22,
+        "amount": "110 000,00",
+        "amount_value": 110000.0,
+        "description": "platy zam-ců v pracovním poměru (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 23,
+        "amount": "27 000,00",
+        "amount_value": 27000.0,
+        "description": "povinné pojistné na soc. zabezp. a příspěv. na stát. pol. zam. (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 24,
+        "amount": "10 000,00",
+        "amount_value": 10000.0,
+        "description": "povinné pojistné na veřejné zdr. poj. (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 25,
+        "amount": "130 000,00",
+        "amount_value": 130000.0,
+        "description": "platy zam-ců v pracovním poměru (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 26,
+        "amount": "32 000,00",
+        "amount_value": 32000.0,
+        "description": "povinné pojistné na sociální zabezpečení a příspěvek na státní pol. zam. (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 27,
+        "amount": "12 000,00",
+        "amount_value": 12000.0,
+        "description": "povinné pojistné na veřejné zdr. poj. (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 28,
+        "amount": "650 000,00",
+        "amount_value": 650000.0,
+        "description": "platy zam-ců v pracovním poměru (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 29,
+        "amount": "161 000,00",
+        "amount_value": 161000.0,
+        "description": "povinné pojistné na soc. zabezp. a příspěv. na stát. pol. zam. (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 30,
+        "amount": "59 000,00",
+        "amount_value": 59000.0,
+        "description": "povinné pojistné na veřejné zdr. poj. (RZ 109/2026/ZM"
+      },
+      {
+        "section_type": "vydaje",
+        "row_number": 33,
+        "amount": "150 000,00",
+        "amount_value": 150000.0,
+        "description": "platy zam-ců v pracovním poměru (RZ 109/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UZ-24-2/26"
+    ],
+    "plain_title": "platy zam-ců v pracovním poměru",
+    "affected_place": "platy zam-ců v pracovním poměru"
+  },
+  "110/2026/ZM": {
+    "opatreni_id": "RO/21/2026",
+    "rows": [
+      {
+        "section_type": "vydaje",
+        "row_number": 31,
+        "amount": "2 962 002,50",
+        "amount_value": 2962002.5,
+        "description": "Litovel - chodník Olomoucká - předfinancování dotačních výdajů (RZ 110/2026/ZM"
+      },
+      {
+        "section_type": "financovani",
+        "row_number": 8,
+        "amount": "2 962 002,50",
+        "amount_value": 2962002.5,
+        "description": "změna stavu krátkodobých prostředků na bankovních účtech ... (RZ 110/2026/ZM"
+      }
+    ],
+    "resolution_ids": [
+      "UZ-24-2/26"
+    ],
+    "plain_title": "Litovel - chodník Olomoucká - předfinancování dotačních výdajů",
+    "affected_place": "Litovel / chodník Olomoucká"
   },
   "22/2027/RM": {
     "opatreni_id": "RO/5/2024",
